@@ -8,20 +8,8 @@ const nav = [
 ];
 
 function BrandMark({ small = false }) {
-  return <div className={`brand-mark ${small ? 'brand-mark-small' : ''}`} aria-label="Eco-Orbit logo">
-    <svg viewBox="0 0 100 100" role="img" aria-hidden="true">
-      <defs>
-        <linearGradient id="leaf" x1="0" x2="1" y1="0" y2="1"><stop stopColor="#a7e75a"/><stop offset="1" stopColor="#078b58"/></linearGradient>
-        <linearGradient id="blue" x1="0" x2="1" y1="0" y2="1"><stop stopColor="#42c8dc"/><stop offset="1" stopColor="#1747b5"/></linearGradient>
-      </defs>
-      <path d="M50 7a38 38 0 0 1 35 22l-11 1 18 13 3-22-7 7A45 45 0 0 0 19 17l9 9A36 36 0 0 1 50 7Z" fill="url(#leaf)"/>
-      <path d="M91 50a41 41 0 0 1-24 37l-1-12-14 17 23 2-7-7a49 49 0 0 0 31-37Z" fill="url(#blue)"/>
-      <path d="M50 93A43 43 0 0 1 13 70l12-1L8 55 6 78l7-7a50 50 0 0 0 37 29Z" fill="#159b70"/>
-      <path d="M11 50A40 40 0 0 1 35 13l1 12 14-17-23-2 7 7A49 49 0 0 0 3 50Z" fill="#1d55c2"/>
-      <circle cx="50" cy="50" r="21" fill="#f7fff8" stroke="#1b55b9" strokeWidth="4"/>
-      <path d="M51 67C30 54 39 34 61 30c4 20-1 31-10 37Z" fill="url(#leaf)" stroke="#087b53" strokeWidth="2"/>
-      <path d="M49 62c3-10 7-17 13-24" fill="none" stroke="#fff" strokeWidth="2.5" strokeLinecap="round"/>
-    </svg>
+  return <div className={`brand-mark ${small ? 'brand-mark-small' : ''}`}>
+    <img src="/eco-orbit-logo.webp" alt="Eco-Orbit Initiatives official logo" />
   </div>;
 }
 
