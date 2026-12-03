@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import './styles.css';
+import { ecoOrbitLogo } from './brand-logo.js';
 
 const nav = [
   ['Home', '#home'], ['About', '#about'], ['Initiatives', '#initiatives'],
@@ -9,7 +10,7 @@ const nav = [
 
 function BrandMark({ small = false }) {
   return <div className={`brand-mark ${small ? 'brand-mark-small' : ''}`}>
-    <img src="/eco-orbit-logo.webp" alt="Eco-Orbit Initiatives official logo" />
+    <img src={ecoOrbitLogo} alt="Eco-Orbit Initiatives official logo" />
   </div>;
 }
 
