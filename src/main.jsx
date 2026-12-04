@@ -30,7 +30,7 @@ function App() {
     <div className="topline"><div className="container topline-inner"><span>Building a greener tomorrow, together</span><span>Gorakhpur · Uttar Pradesh, India</span></div></div>
     <header className="site-header">
       <div className="container header-inner">
-        <a className="brand" href="#home"><BrandMark small/><span><b>ECO-ORBIT</b><small>INITIATIVES</small></span></a>
+        <a className="brand" href="#home" aria-label="Eco-Orbit Initiatives home"><BrandMark small/><img className="header-wordmark" src="/eco-orbit-wordmark.svg" alt="Eco-Orbit Initiatives"/></a>
         <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation" aria-expanded={menuOpen}>☰</button>
         <nav className={menuOpen ? 'nav nav-open' : 'nav'}>{nav.map(([label, href]) => <a key={href} href={href} onClick={() => setMenuOpen(false)}>{label}</a>)}<a className="nav-cta" href="#contact">Get Involved <Arrow/></a></nav>
       </div>
@@ -102,7 +102,7 @@ function App() {
 
       <section className="contact-section section-pad" id="contact"><div className="container contact-grid"><div><SectionTag>Start a conversation</SectionTag><h2>Let’s make sustainability <em>a shared journey.</em></h2><p>Interested in school participation, programme details or potential partnerships? Send an enquiry to the Eco-Orbit Initiatives team.</p><div className="contact-location"><span>⌖</span><div><b>Gorakhpur, Uttar Pradesh</b><small>India</small></div></div></div><div className="contact-panel"><h3>How can we work together?</h3><p>Use the email link below to share your school or organisation details and the kind of collaboration you have in mind.</p><a className="btn btn-primary btn-wide" href="mailto:hello@eco-orbit.in?subject=Enquiry%20for%20Eco-Orbit%20Initiatives">Email Eco-Orbit <Arrow/></a><small className="contact-note">Email address shown is a proposed placeholder. Please confirm the official contact email before publishing.</small></div></div></section>
     </main>
-    <footer className="footer"><div className="container footer-main"><a className="brand brand-footer" href="#home"><BrandMark small/><span><b>ECO-ORBIT</b><small>INITIATIVES</small></span></a><p>Towards a circular and sustainable tomorrow.</p><div className="footer-links"><a href="#about">About</a><a href="#ggsp">GGSP</a><a href="#recognition">Recognition</a><a href="#contact">Contact</a></div></div><div className="container footer-bottom"><span>© {new Date().getFullYear()} Eco-Orbit Initiatives. All rights reserved.</span><span>Gorakhpur, Uttar Pradesh, India</span></div></footer>
+    <footer className="footer"><div className="container footer-main"><div className="footer-brand-stack"><a className="brand brand-footer" href="#home" aria-label="Eco-Orbit Initiatives home"><img className="footer-eco-wordmark" src="/eco-orbit-wordmark.svg" alt="Eco-Orbit Initiatives"/></a><img className="footer-ggsp-wordmark" src="/ggsp-wordmark.svg" alt="Gorakhpur Green School Project (GGSP)"/></div><p>Towards a circular and sustainable tomorrow.</p><div className="footer-links"><a href="#about">About</a><a href="#ggsp">GGSP</a><a href="#recognition">Recognition</a><a href="#contact">Contact</a></div></div><div className="container footer-bottom"><span>© {new Date().getFullYear()} Eco-Orbit Initiatives. All rights reserved.</span><span>Gorakhpur, Uttar Pradesh, India</span></div></footer>
   </>;
 }
 
