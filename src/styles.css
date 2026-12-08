@@ -54,3 +54,43 @@
 .contact-mini>a,.contact-mini>span{display:flex;align-items:center;gap:9px;color:#d8ebdc;text-decoration:none;font-size:11px;font-weight:650}
 .contact-mini>a:hover{color:#bce28d}
 .contact-mini>span[aria-hidden="true"]{display:inline}
+
+
+/* Eco-Orbit parent brand and multi-sector homepage */
+.expertise-section{background:#f1f6f2}
+.expertise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.expertise-card{background:#fff;border:1px solid #e1ebe3;border-radius:17px;padding:25px 23px;min-height:220px;box-shadow:0 8px 26px #183d2b09}
+.expertise-card>span{width:47px;height:47px;border-radius:14px;background:#e6f2e8;color:#2d6a4f;display:grid;place-items:center}
+.expertise-card>span svg{width:23px;height:23px}
+.expertise-card h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:16px;color:#204532;margin:18px 0 9px}
+.expertise-card p{font-size:11px;line-height:1.8;color:#687a70;margin:0}
+.solutions-section{background:#fff}
+.solutions-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:75px;align-items:center}
+.solutions-grid h2{margin-bottom:17px}
+.solutions-grid>div:first-child>p{font-size:13px;line-height:1.9;color:#687a70;margin:0 0 23px}
+.sector-list{display:grid;gap:12px}
+.sector-list article{display:grid;grid-template-columns:42px 1fr;gap:14px;padding:18px 20px;border:1px solid #e5ece6;border-radius:13px;background:#fbfdfb}
+.sector-list article>b{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#e6f2e8;color:#2d6a4f;font-size:10px}
+.sector-list h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;color:#244633;margin:2px 0 5px}
+.sector-list p{font-size:10px;line-height:1.7;color:#6c7b72;margin:0}
+.school-program-intro{padding:58px 0;background:linear-gradient(110deg,#173f30,#246546);color:#fff}
+.school-program-inner{display:flex;justify-content:space-between;align-items:center;gap:30px}
+.school-program-inner>div{max-width:710px}
+.school-program-inner span{font-size:9px;letter-spacing:1.8px;font-weight:850;color:#bce28d}
+.school-program-inner h2{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(31px,4vw,43px);margin:9px 0;color:#fff}
+.school-program-inner h2 em{color:#c1e58c}
+.school-program-inner p{font-size:12px;line-height:1.85;color:#d6e8da;margin:0;max-width:700px}
+.school-program-inner .btn{flex:0 0 auto;background:#fff;color:#194a32;border-color:#fff}
+.contact-section{background:#f0f5f1}
+.contact-panel{display:grid;grid-template-columns:1fr .8fr;gap:60px;align-items:center;background:#fff;border:1px solid #e2ebe4;border-radius:20px;padding:42px 46px;box-shadow:0 12px 34px #173d2a0b}
+.contact-panel h2{margin:12px 0 15px}
+.contact-panel>div:first-child>p{font-size:12px;line-height:1.85;color:#687a70;max-width:570px;margin:0}
+.contact-details{display:grid;gap:11px;padding:20px 22px;border-radius:14px;background:#eff6f0}
+.contact-details>b{font-family:'Plus Jakarta Sans',sans-serif;font-size:17px;color:#214a34}
+.contact-details>small{font-size:10px;color:#718276;margin-top:-8px}
+.contact-details>a,.contact-details>span{display:flex;align-items:center;gap:10px;color:#315d43;text-decoration:none;font-size:11px;font-weight:700}
+.contact-details svg{width:17px;color:#2d7b4c}
+.contact-details a:hover{color:#0077b6}
+.brand-copy small{letter-spacing:1.6px}
+@media(max-width:980px){.expertise-grid{grid-template-columns:repeat(2,1fr)}.solutions-grid{gap:35px}.contact-panel{gap:30px;padding:34px}}
+@media(max-width:720px){.expertise-grid{grid-template-columns:1fr}.expertise-card{min-height:0;padding:22px}.solutions-grid{grid-template-columns:1fr;gap:25px}.school-program-inner{align-items:flex-start;flex-direction:column}.school-program-intro{padding:43px 0}.school-program-inner .btn{width:100%;justify-content:center}.contact-panel{grid-template-columns:1fr;gap:22px;padding:25px 20px}.contact-panel h2{font-size:34px}.contact-details{padding:18px}.brand-copy small{letter-spacing:1.1px}}
