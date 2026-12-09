@@ -94,3 +94,32 @@
 .brand-copy small{letter-spacing:1.6px}
 @media(max-width:980px){.expertise-grid{grid-template-columns:repeat(2,1fr)}.solutions-grid{gap:35px}.contact-panel{gap:30px;padding:34px}}
 @media(max-width:720px){.expertise-grid{grid-template-columns:1fr}.expertise-card{min-height:0;padding:22px}.solutions-grid{grid-template-columns:1fr;gap:25px}.school-program-inner{align-items:flex-start;flex-direction:column}.school-program-intro{padding:43px 0}.school-program-inner .btn{width:100%;justify-content:center}.contact-panel{grid-template-columns:1fr;gap:22px;padding:25px 20px}.contact-panel h2{font-size:34px}.contact-details{padding:18px}.brand-copy small{letter-spacing:1.1px}}
+
+
+/* Who can approach us — sector audience cards */
+.audience-section{background:linear-gradient(180deg,#f2f7f3 0%,#eaf3ed 100%);position:relative;overflow:hidden}
+.audience-section:before{content:"";position:absolute;width:440px;height:440px;border:1px solid #d8e9dc;border-radius:50%;right:-245px;top:25px;box-shadow:0 0 0 42px #e1eee455,0 0 0 86px #e1eee433;pointer-events:none}
+.audience-section>.wrap{position:relative;z-index:1}
+.audience-heading{align-items:end}
+.audience-heading>p{max-width:490px}
+.audience-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:17px}
+.audience-card{grid-column:span 2;display:flex;flex-direction:column;min-height:280px;padding:25px 24px 21px;background:rgba(255,255,255,.94);border:1px solid #dfeae1;border-radius:17px;box-shadow:0 9px 26px #183d2b0a;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.audience-card:nth-child(4),.audience-card:nth-child(5){grid-column:span 3}
+.audience-card:hover{transform:translateY(-4px);border-color:#b9d5bf;box-shadow:0 17px 36px #183d2b13}
+.audience-card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
+.audience-icon{width:49px;height:49px;display:grid;place-items:center;border-radius:15px;background:#e6f2e8;color:#2d7650}
+.audience-icon svg{width:23px;height:23px;stroke-width:1.8}
+.audience-number{font-size:8px;letter-spacing:1.25px;font-weight:850;color:#8a9c8f}
+.audience-card h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:17px;line-height:1.38;letter-spacing:-.25px;color:#214632;margin:0 0 15px}
+.audience-need{font-size:8px;font-weight:850;letter-spacing:1.55px;color:#42805a;margin-bottom:7px}
+.audience-card p{font-size:11px;line-height:1.8;color:#687a70;margin:0 0 19px}
+.audience-card>a{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:14px;border-top:1px solid #e8efe9;color:#286344;text-decoration:none;font-size:10px;font-weight:800}
+.audience-card>a svg{width:15px;height:15px;transition:transform .2s}
+.audience-card>a:hover svg{transform:translateX(4px)}
+.audience-cta{display:flex;align-items:center;justify-content:space-between;gap:25px;margin-top:22px;padding:23px 26px;border:1px solid #dbe8dd;border-radius:15px;background:#fff}
+.audience-cta>div{display:grid;gap:5px}
+.audience-cta b{font-family:'Plus Jakarta Sans',sans-serif;font-size:14px;color:#244633}
+.audience-cta span{font-size:10px;line-height:1.6;color:#718176}
+.audience-cta .btn{flex:0 0 auto}
+@media(max-width:980px){.audience-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.audience-card,.audience-card:nth-child(4),.audience-card:nth-child(5){grid-column:auto}.audience-card{min-height:270px}}
+@media(max-width:720px){.audience-section{padding:68px 0}.audience-grid{grid-template-columns:1fr;gap:12px}.audience-card{min-height:0;padding:21px 19px}.audience-card-top{margin-bottom:15px}.audience-card h3{font-size:16px}.audience-card p{font-size:11px}.audience-cta{align-items:stretch;flex-direction:column;padding:20px}.audience-cta .btn{width:100%;justify-content:center}}
