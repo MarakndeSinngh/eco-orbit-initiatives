@@ -123,3 +123,10 @@
 .audience-cta .btn{flex:0 0 auto}
 @media(max-width:980px){.audience-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.audience-card,.audience-card:nth-child(4),.audience-card:nth-child(5){grid-column:auto}.audience-card{min-height:270px}}
 @media(max-width:720px){.audience-section{padding:68px 0}.audience-grid{grid-template-columns:1fr;gap:12px}.audience-card{min-height:0;padding:21px 19px}.audience-card-top{margin-bottom:15px}.audience-card h3{font-size:16px}.audience-card p{font-size:11px}.audience-cta{align-items:stretch;flex-direction:column;padding:20px}.audience-cta .btn{width:100%;justify-content:center}}
+
+/* Multi-page navigation, impact transparency and WhatsApp */
+.whatsapp-float{position:fixed;z-index:45;right:22px;bottom:22px;display:flex;align-items:center;gap:9px;padding:13px 17px;border-radius:99px;background:#16834a;color:#fff;box-shadow:0 10px 28px #0b482c38;font-size:11px;font-weight:800;transition:transform .2s,box-shadow .2s}
+.whatsapp-float:hover{transform:translateY(-3px);box-shadow:0 15px 32px #0b482c48}
+.whatsapp-float svg{width:19px;height:19px}
+.impact-grid strong{font-size:27px}
+@media(max-width:720px){.whatsapp-float{right:14px;bottom:14px;padding:13px;border-radius:50%}.whatsapp-float span{display:none}}
