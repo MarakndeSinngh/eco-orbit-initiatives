@@ -249,3 +249,24 @@
 @media(max-width:900px){.purpose-core-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.purpose-section{padding:60px 0}.purpose-lead-grid,.policy-grid{grid-template-columns:1fr}.purpose-lead-card{padding:23px}.purpose-core{padding:46px 0}.purpose-core-grid{grid-template-columns:1fr 1fr}.policy-alignment{padding:25px 19px 20px}.purpose-core-card{min-height:0;padding:18px 15px}}
 @media(max-width:390px){.purpose-core-grid{grid-template-columns:1fr}}
+
+
+/* Footer refresh: olive green to royal blue dual-tone palette */
+.footer{
+  background:linear-gradient(112deg,#697642 0%,#52618a 52%,#30458f 100%);
+  color:#f5f6ed;
+}
+.footer-brand>p{color:#edf0df}
+.footer-subbrand{border-left-color:#c4d58a}
+.footer-subbrand span{color:#e0e9b6}
+.footer-subbrand small{color:#d9e2ff}
+.footer-nav h4{color:#fff}
+.footer-nav a,.footer-nav span{color:#edf0fa}
+.footer-nav a:hover{color:#e1e99a}
+.footer-nav svg{color:#d6e59a}
+.footer-disclaimer{border-top-color:#ffffff35;color:#e1e5ee}
+.footer-bottom{
+  background:linear-gradient(112deg,#4d5a30 0%,#263875 100%);
+  border-top-color:#ffffff35;
+}
+.footer-bottom>.wrap{color:#e0e5ef}
