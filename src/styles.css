@@ -213,3 +213,39 @@
 @media(max-width:720px){.brand-lockup{gap:6px!important}.brand-lockup>.brand-emblem{width:42px;height:42px}.brand-lockup>.brand-wordmark{width:188px}}
 @media(max-width:390px){.brand-lockup>.brand-emblem{width:36px;height:36px}.brand-lockup>.brand-wordmark{width:166px}}
 .brand-lockup-footer>.brand-emblem{width:58px;height:58px}.brand-lockup-footer>.brand-wordmark{width:230px}
+
+/* Mission, vision, core ideas and national-policy alignment */
+.purpose-section{background:#f3f7f4}
+.purpose-intro{max-width:760px;margin:0 auto 38px;text-align:center}
+.purpose-intro h2{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(32px,4vw,48px);line-height:1.14;letter-spacing:-1.5px;color:#193d2e;margin:13px 0}
+.purpose-intro h2 em{font-style:normal;color:var(--leaf)}
+.purpose-intro>p{max-width:660px;margin:0 auto;color:#687a70;font-size:13px;line-height:1.85}
+.purpose-lead-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.purpose-lead-card{position:relative;overflow:hidden;background:#fff;border:1px solid #e1ebe3;border-radius:18px;padding:28px 30px;box-shadow:0 12px 32px #183d2b0b}
+.purpose-lead-card:after{content:"";position:absolute;width:170px;height:170px;border:1px solid #dcebe0;border-radius:50%;right:-70px;top:-85px;box-shadow:0 0 0 18px #f4f8f4,0 0 0 19px #e5eee7}
+.purpose-card-icon{width:48px;height:48px;display:grid;place-items:center;background:#e8f3e9;color:#2d6a4f;border-radius:14px;margin-bottom:18px}
+.purpose-card-icon svg{width:24px;height:24px}
+.purpose-card-label,.purpose-subhead>span{font-size:9px;font-weight:850;letter-spacing:1.7px;color:#438257}
+.purpose-lead-card h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:23px;color:#204532;margin:10px 0}
+.purpose-lead-card p{font-size:12px;line-height:1.9;color:#63756a;margin:0;max-width:560px}
+.vision-card{background:linear-gradient(135deg,#fff,#f4faf4)}
+.purpose-core{padding:64px 0 58px}
+.purpose-subhead{margin-bottom:22px}
+.purpose-subhead h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(24px,3vw,32px);letter-spacing:-.7px;color:#1e4431;margin:9px 0 0}
+.purpose-core-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.purpose-core-card{background:#fff;border:1px solid #e2ebe4;border-radius:15px;padding:22px 20px;min-height:190px;box-shadow:0 8px 22px #183d2b08}
+.core-icon{width:40px;height:40px;display:grid;place-items:center;background:#e8f3e9;color:#328052;border-radius:12px}
+.core-icon svg{width:20px;height:20px}
+.purpose-core-card h4{font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;color:#234a35;margin:15px 0 8px}
+.purpose-core-card p{font-size:10px;line-height:1.8;color:#6b7c72;margin:0}
+.policy-alignment{padding:34px 30px 28px;background:#fff;border:1px solid #e1ebe3;border-radius:20px;box-shadow:0 12px 34px #183d2b0a}
+.policy-intro{max-width:850px;font-size:12px;line-height:1.85;color:#66776d;margin:0 0 22px}
+.policy-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 26px}
+.policy-item{display:flex;align-items:flex-start;gap:13px;padding:18px 0;border-top:1px solid #e9efea}
+.policy-item>span{flex:0 0 30px;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:#e8f3e9;color:#2d6a4f;font-size:9px;font-weight:850}
+.policy-item h4{font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;color:#244a35;margin:2px 0 7px}
+.policy-item p{font-size:10px;line-height:1.8;color:#6a7a70;margin:0}
+.policy-note{margin:17px 0 0;padding:13px 15px;background:#f5f8f5;border-left:3px solid #77a96c;color:#718077;font-size:9px;line-height:1.7}
+@media(max-width:900px){.purpose-core-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.purpose-section{padding:60px 0}.purpose-lead-grid,.policy-grid{grid-template-columns:1fr}.purpose-lead-card{padding:23px}.purpose-core{padding:46px 0}.purpose-core-grid{grid-template-columns:1fr 1fr}.policy-alignment{padding:25px 19px 20px}.purpose-core-card{min-height:0;padding:18px 15px}}
+@media(max-width:390px){.purpose-core-grid{grid-template-columns:1fr}}
