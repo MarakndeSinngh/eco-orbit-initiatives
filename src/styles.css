@@ -168,3 +168,10 @@
 .footer-subbrand{gap:5px}
 @media(max-width:980px){.process-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:720px){.benefit-grid,.process-grid{grid-template-columns:1fr}.benefit-art{height:125px}.process-grid article{min-height:0}}
+
+/* Official visiting-card inspired Eco-Orbit wordmark */
+.brand-lockup{gap:0!important;min-width:0}
+.brand-lockup>.brand-wordmark{display:block;width:270px;height:auto;max-width:100%;flex:0 1 auto}
+.brand-lockup>.brand-copy{display:none!important}
+@media(max-width:720px){.brand-lockup>.brand-wordmark{width:226px}}
+@media(max-width:390px){.brand-lockup>.brand-wordmark{width:205px}}
