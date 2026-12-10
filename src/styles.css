@@ -205,3 +205,11 @@
 @media(max-width:720px){.hero-visual{height:auto;min-height:0;transform:none;margin:0}.service-carousel{max-width:540px;padding-bottom:4px}.service-carousel-stage{height:340px;border-radius:17px;perspective:1000px}.service-slide{width:218px;height:300px;margin:-150px 0 0 -109px;border-radius:17px}.service-slide-copy{left:15px;right:15px;bottom:15px;gap:7px}.service-slide-copy>b{font-size:16px}.service-slide-copy>span{font-size:8px;-webkit-line-clamp:3}.service-slide-top{top:13px;left:13px;right:13px}.service-slide-top>span:last-child{width:33px;height:33px}.service-carousel-controls{margin-top:4px}.service-carousel-caption{margin-top:9px;font-size:7px}}
 @media(max-width:390px){.service-carousel-stage{height:315px}.service-slide{width:202px;height:280px;margin:-140px 0 0 -101px}.service-slide-copy>b{font-size:15px}.service-slide-copy>span{-webkit-line-clamp:2}}
 @media(prefers-reduced-motion:reduce){.service-slide,.service-slide-image,.service-carousel-controls>button,.service-carousel-dots button{transition:none!important}}
+
+/* Brand lockup: original emblem + original transparent wordmark */
+.brand-lockup{gap:9px!important;min-width:0}
+.brand-lockup>.brand-emblem{display:block;width:52px;height:52px;object-fit:contain;flex:0 0 auto}
+.brand-lockup>.brand-wordmark{display:block;width:218px;height:auto;max-width:100%;flex:0 1 auto}
+@media(max-width:720px){.brand-lockup{gap:6px!important}.brand-lockup>.brand-emblem{width:42px;height:42px}.brand-lockup>.brand-wordmark{width:188px}}
+@media(max-width:390px){.brand-lockup>.brand-emblem{width:36px;height:36px}.brand-lockup>.brand-wordmark{width:166px}}
+.brand-lockup-footer>.brand-emblem{width:58px;height:58px}.brand-lockup-footer>.brand-wordmark{width:230px}
