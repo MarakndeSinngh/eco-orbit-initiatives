@@ -130,3 +130,41 @@
 .whatsapp-float svg{width:19px;height:19px}
 .impact-grid strong{font-size:27px}
 @media(max-width:720px){.whatsapp-float{right:14px;bottom:14px;padding:13px;border-radius:50%}.whatsapp-float span{display:none}}
+
+/* Eco-Orbit visiting-card palette and homepage refresh */
+:root{--forest:#173f30;--leaf:#2b984b;--blue:#253f98;--yellow:#ffb703;--teal:#078b83;--paper:#fbfcf8}
+.brand-copy strong{background:linear-gradient(95deg,#4baf35 0%,#16835b 47%,#087f89 67%,#253f98 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand-copy strong i{color:#4baf35}
+.brand-copy small{font-size:8px;letter-spacing:.35px;color:#287052!important;font-weight:700}
+.brand-copy small b{color:#253f98}
+.hero{background:radial-gradient(ellipse at 75% 48%,rgba(40,164,100,.23),transparent 37%),radial-gradient(ellipse at 5% 5%,rgba(10,136,130,.18),transparent 38%),linear-gradient(115deg,#082b20 0%,#104a34 55%,#08745a 100%);color:#fff}
+.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(215,247,220,.15) 1px,transparent 1px);background-size:24px 24px;opacity:.32;pointer-events:none}
+.hero .hero-copy,.hero .hero-visual{position:relative;z-index:1}
+.hero .eyebrow-pill{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.22);color:#d8f0d8}
+.hero .eyebrow-pill svg{color:#a9dc75}
+.hero h1{color:#fff}.hero h1 em{color:#a8df67}.hero-copy>p{color:#d3e8da}
+.hero .btn-primary{background:#63c934;color:#12351f;border-color:#63c934;box-shadow:0 10px 25px rgba(72,190,53,.24)}
+.hero .btn-outline{color:#fff;border-color:rgba(255,255,255,.45);background:rgba(255,255,255,.06)}
+.hero-trust span{color:#d4ead9}.hero-trust svg{color:#a9dc75}
+.hero-slide-stage{background:linear-gradient(145deg,#e7f5e8,#c6e6cf);border-color:rgba(255,255,255,.65);box-shadow:0 28px 75px rgba(0,0,0,.24)}
+.hero-slide-count{color:#d6eedb}
+.did-you-know{background:#f6faf5}.benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.benefit-grid article{background:#fff;border:1px solid #e0ebe1;border-radius:18px;padding:22px;box-shadow:0 10px 30px rgba(20,59,42,.07)}
+.benefit-art{height:145px;border-radius:14px;display:grid;place-items:center;margin-bottom:18px;position:relative;overflow:hidden}
+.benefit-art:before,.benefit-art:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.6);border-radius:50%;width:112px;height:112px}
+.benefit-art:after{width:148px;height:148px}.benefit-art svg{width:54px;height:54px;z-index:1;color:#fff;stroke-width:1.5}
+.benefit-art.energy{background:radial-gradient(circle at 50% 40%,#b9e76b,#31964b 68%,#17603d)}
+.benefit-art.pollution{background:radial-gradient(circle at 50% 40%,#52c9bd,#087c85 68%,#174c6e)}
+.benefit-art.resources{background:radial-gradient(circle at 50% 40%,#b8df76,#3c934a 68%,#1b5b3c)}
+.benefit-grid h3,.process-grid h3{font-family:'Plus Jakarta Sans',sans-serif;color:#1e4934;font-size:17px;margin:0 0 8px}
+.benefit-grid p,.process-grid p{font-size:11px;line-height:1.75;color:#687a70;margin:0}
+.process-section{background:#fff}.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.process-grid article{position:relative;border:1px solid #e2ebe3;border-radius:16px;padding:21px;background:#fbfdfb;min-height:205px}
+.process-grid article>b{position:absolute;right:17px;top:16px;color:#a6b6a9;font-size:11px}
+.process-grid article>span{display:grid;place-items:center;width:43px;height:43px;border-radius:13px;background:#e8f4e9;color:#2b984b;margin-bottom:18px}
+.process-grid article>span svg{width:22px}.process-grid h3{font-size:14px}
+.school-program-intro{background:linear-gradient(110deg,#173f30,#0c7560)}
+.school-program-inner h2{max-width:760px}.school-program-inner h2 em{color:#a9df6c}
+.footer-subbrand{gap:5px}
+@media(max-width:980px){.process-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:720px){.benefit-grid,.process-grid{grid-template-columns:1fr}.benefit-art{height:125px}.process-grid article{min-height:0}}
