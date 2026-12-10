@@ -270,3 +270,6 @@
   border-top-color:#ffffff35;
 }
 .footer-bottom>.wrap{color:#e0e5ef}
+
+.about-copy .text-link{display:inline-flex;align-items:center;gap:8px;margin-top:5px;font-size:12px;font-weight:800;color:#267a4c;text-decoration:none}
+.about-copy .text-link:hover{color:#24458f}
