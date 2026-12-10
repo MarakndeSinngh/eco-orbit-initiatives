@@ -24,7 +24,7 @@ const questions=[
 {q:'Where should a banana peel go?',choices:['Blue Bin','Black Bin','Green Bin','Red Bin'],answer:2,why:'Banana peels are wet organic waste and can be composted in the Green Bin.'},
 {q:'Where should an old AA battery be stored?',choices:['Green Bin','Red Bin','Black Bin','Blue Bin'],answer:2,why:'Batteries are hazardous e-waste. Keep them separate in the Black Bin collection stream.'}];
 
-function Brand({footer=false}){return <a className={footer?'brand-lockup brand-lockup-footer':'brand-lockup'} href="#home" aria-label="Eco-Orbit Initiatives home"><img className="brand-wordmark" src="/eco-orbit-wordmark.webp" alt="ECO ORBIT INITIATIVES — Towards a Circular and Sustainable Tomorrow"/></a>}
+function Brand({footer=false}){return <a className={footer?'brand-lockup brand-lockup-footer':'brand-lockup'} href="#home" aria-label="Eco-Orbit Initiatives home"><img className="brand-emblem" src="/eco-orbit-logo.webp" alt="" /><img className="brand-wordmark" src="/eco-orbit-wordmark.webp" alt="ECO ORBIT INITIATIVES — Towards a Circular and Sustainable Tomorrow"/></a>}
 
 function App(){
 const [menu,setMenu]=useState(false),[quizIndex,setQuizIndex]=useState(0),[answers,setAnswers]=useState({}),[showScore,setShowScore]=useState(false),[toast,setToast]=useState(''),[heroSlide,setHeroSlide]=useState(0);
