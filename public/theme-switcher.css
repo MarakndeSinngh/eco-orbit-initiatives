@@ -51,3 +51,15 @@
  .header-inner>.theme-switcher .theme-trigger{padding:6px 7px;font-size:9px}
  .header-inner>.mobile-toggle{padding:5px}
 }
+
+
+/* Hero contrast fix: keep copy and calls-to-action readable in every theme */
+.hero .hero-copy>p{color:#52665b!important;opacity:1!important;text-shadow:none!important}
+.hero .hero-trust{color:#456451!important;opacity:1!important}
+.hero .hero-trust span{color:#456451!important;opacity:1!important}
+.hero .hero-trust svg{color:var(--theme-accent)!important;opacity:1!important}
+.hero .hero-actions .btn-primary{background:var(--theme-primary)!important;color:#fff!important;border-color:var(--theme-primary)!important;opacity:1!important}
+.hero .hero-actions .btn-outline{background:#fff!important;color:var(--theme-ink)!important;border:1px solid var(--theme-line)!important;opacity:1!important}
+.hero .hero-actions .btn:hover{filter:brightness(.97)}
+.hero .eyebrow-pill{color:var(--theme-ink)!important;opacity:1!important}
+@media(max-width:720px){.hero .hero-copy>p{font-size:14px;line-height:1.8;color:#52665b!important}.hero .hero-trust{font-size:10px;gap:12px}}
