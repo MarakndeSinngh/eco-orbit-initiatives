@@ -63,3 +63,43 @@
 .hero .hero-actions .btn:hover{filter:brightness(.97)}
 .hero .eyebrow-pill{color:var(--theme-ink)!important;opacity:1!important}
 @media(max-width:720px){.hero .hero-copy>p{font-size:14px;line-height:1.8;color:#52665b!important}.hero .hero-trust{font-size:10px;gap:12px}}
+
+
+/* Contrast guardrails for dark/photographic sections in every appearance theme.
+   Theme ink is intended for light surfaces; never apply it to dark panels. */
+:root[data-theme] .register-section .register-copy h2,
+:root[data-theme] .register-section .register-copy h2 em{color:#fff!important;opacity:1!important}
+:root[data-theme] .register-section .register-copy h2 em{color:#c7e99b!important}
+:root[data-theme] .register-section .register-copy>p{color:#e0ece4!important;opacity:1!important}
+:root[data-theme] .register-section .register-benefits,
+:root[data-theme] .register-section .register-benefits span{color:#edf5ef!important;opacity:1!important}
+:root[data-theme] .register-section .register-benefits svg,
+:root[data-theme] .register-section .contact-mini svg{color:#c7e99b!important}
+:root[data-theme] .register-section .contact-mini,
+:root[data-theme] .register-section .contact-mini a,
+:root[data-theme] .register-section .contact-mini small{color:#edf5ef!important;opacity:1!important}
+:root[data-theme] .register-section .register-copy .section-kicker{color:#c7e99b!important}
+:root[data-theme] .register-section .register-form h3{color:#193d2e!important}
+:root[data-theme] .register-section .register-form label{color:#405b4b!important}
+:root[data-theme] .register-section .register-form .form-disclaimer{color:#687a70!important}
+:root[data-theme] .register-section .submit-btn{background:var(--theme-primary)!important;color:#fff!important;border-color:var(--theme-primary)!important}
+:root[data-theme] .school-program-intro h2,
+:root[data-theme] .school-program-intro h2 em{color:#fff!important;opacity:1!important}
+:root[data-theme] .school-program-intro h2 em{color:#c7e99b!important}
+:root[data-theme] .school-program-intro p{color:#e5efe8!important;opacity:1!important}
+:root[data-theme] .school-program-intro .btn{background:var(--theme-primary)!important;color:#fff!important;border-color:transparent!important}
+:root[data-theme] .impact{color:#fff!important}
+:root[data-theme] .impact-grid span{color:#f0f6f1!important}
+:root[data-theme] .impact-note{color:#d8e8dc!important}
+:root[data-theme] .footer-nav a,
+:root[data-theme] .footer-nav span,
+:root[data-theme] .footer-brand>p,
+:root[data-theme] .footer-disclaimer,
+:root[data-theme] .footer-bottom>.wrap{color:#edf4ef!important}
+:root[data-theme] .footer-subbrand span,
+:root[data-theme] .footer-subbrand small,
+:root[data-theme] .footer-nav svg{color:#d5e9bd!important}
+:root[data-theme] .register-section .section-kicker{color:#c7e99b!important}
+:root[data-theme] .section .section-heading>p,
+:root[data-theme] .about-copy>p,
+:root[data-theme] .purpose-intro>p{opacity:1}
