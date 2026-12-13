@@ -41,7 +41,7 @@ return <>
 <main>
 <section className="hero-only-slider" id="home" aria-label="Eco-Orbit sustainability image gallery">
   <div className="hero-strip" style={{transform:`translateX(-${heroSlide*16.6666667}%)`}}>
-    <img src="/eco-orbit-six-slider-strip.webp" alt="Six sustainability visuals featuring e-waste recovery, circular resources and clean energy" draggable="false"/>
+    <img src="/eco-orbit-six-slider-strip.avif" alt="Six sustainability visuals featuring e-waste recovery, circular resources and clean energy" draggable="false"/>
   </div>
   <button type="button" className="hero-image-arrow hero-image-prev" onClick={()=>setHeroSlide(s=>(s+serviceSlides.length-1)%serviceSlides.length)} aria-label="Previous image">‹</button>
   <div className="hero-image-dots" aria-label="Choose slider image">{serviceSlides.map((slide,i)=><button key={slide.id} type="button" className={heroSlide===i?'active':''} onClick={()=>setHeroSlide(i)} aria-label={'Show image '+(i+1)} aria-current={heroSlide===i?'true':undefined}/>)}</div>
