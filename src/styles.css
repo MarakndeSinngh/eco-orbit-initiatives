@@ -388,13 +388,7 @@ body{overflow-x:hidden}
 /* Six-frame homepage slider — source sprite is 6 equal 16:9 frames in one horizontal row (3072 × 288). */
 .hero-only-slider{position:relative;width:100%;height:clamp(320px,45vw,720px);max-height:720px;min-height:320px;overflow:hidden;background:#092f22;isolation:isolate}
 .hero-slide-track,.hero-slide{position:absolute;inset:0;width:100%;height:100%}
-.hero-slide{background-image:url('/eco-orbit-six-slider-strip.avif');background-repeat:no-repeat;background-size:600% 100%;background-position-y:50%;opacity:0;transition:opacity .75s ease;pointer-events:none;will-change:opacity}
-.hero-slide:nth-child(1){background-position-x:0%}
-.hero-slide:nth-child(2){background-position-x:20%}
-.hero-slide:nth-child(3){background-position-x:40%}
-.hero-slide:nth-child(4){background-position-x:60%}
-.hero-slide:nth-child(5){background-position-x:80%}
-.hero-slide:nth-child(6){background-position-x:100%}
+.hero-slide{background-repeat:no-repeat;background-size:cover;background-position:center;opacity:0;transition:opacity .75s ease;pointer-events:none;will-change:opacity}
 .hero-slide.is-active{opacity:1}
 .hero-image-arrow{position:absolute;z-index:2;top:50%;transform:translateY(-50%);width:46px;height:46px;border:1px solid rgba(255,255,255,.72);border-radius:50%;background:rgba(8,39,27,.38);color:white;font-size:30px;line-height:1;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(5px);transition:background .2s,transform .2s}
 .hero-image-arrow:hover{background:rgba(20,83,46,.8);transform:translateY(-50%) scale(1.06)}
