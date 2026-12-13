@@ -384,3 +384,17 @@ body{overflow-x:hidden}
   .hero-trust{display:grid;gap:8px}
 }
 @media(prefers-reduced-motion:reduce){.hero-background{transition:none;transform:none}.hero-dots button,.hero-arrow{transition:none}}
+
+/* Image-only six-frame homepage slider */
+.hero-only-slider{position:relative;width:100%;height:clamp(320px,45vw,720px);max-height:720px;min-height:320px;overflow:hidden;background:#092f22;isolation:isolate}
+.hero-strip{position:absolute;inset:0 auto 0 0;width:600%;height:100%;display:flex;transition:transform .8s cubic-bezier(.22,.75,.25,1);will-change:transform}
+.hero-strip img{display:block;width:100%;height:100%;max-width:none;object-fit:fill;user-select:none;-webkit-user-drag:none}
+.hero-image-arrow{position:absolute;z-index:2;top:50%;transform:translateY(-50%);width:46px;height:46px;border:1px solid rgba(255,255,255,.72);border-radius:50%;background:rgba(8,39,27,.38);color:white;font-size:30px;line-height:1;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(5px);transition:background .2s,transform .2s}
+.hero-image-arrow:hover{background:rgba(20,83,46,.8);transform:translateY(-50%) scale(1.06)}
+.hero-image-prev{left:clamp(14px,3vw,42px)}
+.hero-image-next{right:clamp(14px,3vw,42px)}
+.hero-image-dots{position:absolute;z-index:2;left:50%;bottom:clamp(15px,2.2vw,28px);transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:99px;background:rgba(5,34,24,.28);backdrop-filter:blur(5px)}
+.hero-image-dots button{width:9px;height:9px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.65);cursor:pointer;transition:width .25s,background .25s}
+.hero-image-dots button.active{width:26px;border-radius:99px;background:#a5e95c}
+@media(max-width:720px){.hero-only-slider{height:clamp(300px,72vw,470px);min-height:300px}.hero-image-arrow{width:36px;height:36px;font-size:24px}.hero-image-dots{bottom:12px;gap:8px;padding:8px 11px}}
+@media(prefers-reduced-motion:reduce){.hero-strip,.hero-image-arrow,.hero-image-dots button{transition:none}}
