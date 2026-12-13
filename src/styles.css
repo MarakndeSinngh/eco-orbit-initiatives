@@ -388,7 +388,7 @@ body{overflow-x:hidden}
 /* Image-only six-frame homepage slider */
 .hero-only-slider{position:relative;width:100%;height:clamp(320px,45vw,720px);max-height:720px;min-height:320px;overflow:hidden;background:#092f22;isolation:isolate}
 .hero-strip{position:absolute;inset:0 auto 0 0;width:600%;height:100%;display:flex;transition:transform .8s cubic-bezier(.22,.75,.25,1);will-change:transform}
-.hero-strip img{display:block;width:100%;height:100%;max-width:none;object-fit:fill;user-select:none;-webkit-user-drag:none}
+.hero-strip img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;user-select:none;-webkit-user-drag:none}
 .hero-image-arrow{position:absolute;z-index:2;top:50%;transform:translateY(-50%);width:46px;height:46px;border:1px solid rgba(255,255,255,.72);border-radius:50%;background:rgba(8,39,27,.38);color:white;font-size:30px;line-height:1;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(5px);transition:background .2s,transform .2s}
 .hero-image-arrow:hover{background:rgba(20,83,46,.8);transform:translateY(-50%) scale(1.06)}
 .hero-image-prev{left:clamp(14px,3vw,42px)}
