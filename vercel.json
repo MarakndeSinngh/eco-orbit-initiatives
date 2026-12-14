@@ -2,7 +2,12 @@
   "redirects": [
     {
       "source": "/about.html",
-      "destination": "/meet-the-founder/",
+      "destination": "/about-us/",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/about-us/",
       "permanent": true
     },
     {
