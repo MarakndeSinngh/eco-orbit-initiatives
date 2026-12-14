@@ -460,3 +460,12 @@ body{overflow-x:hidden}
 .brand-lockup-footer>.brand-wordmark{width:250px}
 @media(max-width:720px){.brand-lockup>.brand-wordmark{width:226px}.brand-lockup-footer>.brand-wordmark{width:220px}}
 @media(max-width:390px){.brand-lockup>.brand-wordmark{width:205px}.brand-lockup-footer>.brand-wordmark{width:205px}}
+
+/* Full brand lockup: original circular emblem + original wordmark, side by side. */
+.brand-lockup{display:flex!important;align-items:center;gap:12px!important;min-width:0}
+.brand-lockup>.brand-emblem{display:block!important;flex:0 0 76px;width:76px;height:76px;object-fit:contain}
+.brand-lockup>.brand-wordmark{display:block!important;flex:0 1 270px;width:270px;height:auto;max-width:calc(100% - 88px);object-fit:contain}
+.brand-lockup-footer>.brand-emblem{flex-basis:68px;width:68px;height:68px}
+.brand-lockup-footer>.brand-wordmark{flex-basis:250px;width:250px;max-width:calc(100% - 80px)}
+@media(max-width:720px){.brand-lockup{gap:8px!important}.brand-lockup>.brand-emblem{flex-basis:58px;width:58px;height:58px}.brand-lockup>.brand-wordmark{flex-basis:210px;width:210px;max-width:calc(100% - 66px)}.brand-lockup-footer>.brand-emblem{flex-basis:60px;width:60px;height:60px}.brand-lockup-footer>.brand-wordmark{flex-basis:210px;width:210px;max-width:calc(100% - 68px)}}
+@media(max-width:390px){.brand-lockup>.brand-emblem{flex-basis:48px;width:48px;height:48px}.brand-lockup>.brand-wordmark{flex-basis:180px;width:180px;max-width:calc(100% - 56px)}}
