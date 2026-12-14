@@ -453,3 +453,10 @@ body{overflow-x:hidden}
 .brand-lockup-footer>.brand-wordmark{width:250px}
 @media(max-width:720px){.brand-lockup>.brand-wordmark{width:226px}.brand-lockup-footer>.brand-wordmark{width:220px}}
 @media(max-width:390px){.brand-lockup>.brand-wordmark{width:205px}.brand-lockup-footer>.brand-wordmark{width:205px}}
+
+/* Stable direct-WebP wordmark sizing; never hide the logo asset. */
+.brand-lockup{display:flex;align-items:center;gap:0!important;min-width:0}
+.brand-lockup>.brand-wordmark{display:block!important;width:270px;height:auto;max-width:100%;object-fit:contain;flex:0 1 auto}
+.brand-lockup-footer>.brand-wordmark{width:250px}
+@media(max-width:720px){.brand-lockup>.brand-wordmark{width:226px}.brand-lockup-footer>.brand-wordmark{width:220px}}
+@media(max-width:390px){.brand-lockup>.brand-wordmark{width:205px}.brand-lockup-footer>.brand-wordmark{width:205px}}
