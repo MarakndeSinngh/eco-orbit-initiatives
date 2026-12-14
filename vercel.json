@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/about.html",
+      "destination": "/meet-the-founder/",
+      "permanent": true
+    },
+    {
+      "source": "/founder.html",
+      "destination": "/meet-the-founder/",
+      "permanent": true
+    }
+  ]
+}
