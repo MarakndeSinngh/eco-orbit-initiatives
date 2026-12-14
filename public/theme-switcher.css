@@ -91,14 +91,21 @@
 :root[data-theme] .impact{color:#fff!important}
 :root[data-theme] .impact-grid span{color:#f0f6f1!important}
 :root[data-theme] .impact-note{color:#d8e8dc!important}
-:root[data-theme] .footer-nav a,
+/* Keep the footer light mint in every selectable site theme. The theme switcher must not force light text onto this light surface. */
+:root[data-theme] .footer{background:#edf6f0!important;color:#315c4c!important}
+:root[data-theme] .footer-nav h4{color:#064e3b!important}
+:root[data-theme] .footer-nav a{color:#245c49!important}
+:root[data-theme] .footer-nav a:hover{color:#15803d!important}
 :root[data-theme] .footer-nav span,
 :root[data-theme] .footer-brand>p,
-:root[data-theme] .footer-disclaimer,
-:root[data-theme] .footer-bottom>.wrap{color:#edf4ef!important}
+:root[data-theme] .footer-tagline,
+:root[data-theme] .footer-disclaimer{color:#315c4c!important;text-shadow:none!important}
 :root[data-theme] .footer-subbrand span,
 :root[data-theme] .footer-subbrand small,
-:root[data-theme] .footer-nav svg{color:#d5e9bd!important}
+:root[data-theme] .footer-nav svg{color:#315c4c!important}
+:root[data-theme] .footer-subbrand b{color:#064e3b!important}
+:root[data-theme] .footer-bottom{background:#e3efe7!important;border-color:#c8ddd2!important}
+:root[data-theme] .footer-bottom>.wrap{color:#315c4c!important}
 :root[data-theme] .register-section .section-kicker{color:#c7e99b!important}
 :root[data-theme] .section .section-heading>p,
 :root[data-theme] .about-copy>p,
