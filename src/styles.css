@@ -483,3 +483,13 @@ body{overflow-x:hidden}
 .footer-disclaimer{border-top-color:#b8cfc0!important;color:#4a6658!important}
 .footer-bottom{background:#e3efe7!important;border-top-color:#c6d9cc!important}
 .footer-bottom>.wrap{color:#496556!important}
+
+
+/* Explicitly keep every footer navigation option visible and readable. */
+footer.footer .footer-top{align-items:start!important}
+footer.footer .footer-nav{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:13px!important;min-width:0!important;visibility:visible!important;opacity:1!important;height:auto!important;max-height:none!important;overflow:visible!important}
+footer.footer .footer-nav h4{display:block!important;visibility:visible!important;opacity:1!important;color:#173f30!important;margin:3px 0 7px!important}
+footer.footer .footer-nav>a,footer.footer .footer-nav>span{display:flex!important;visibility:visible!important;opacity:1!important;position:relative!important;color:#385c4b!important;font-size:13px!important;line-height:1.65!important;text-decoration:none!important;white-space:normal!important}
+footer.footer .footer-nav>a:hover{color:#176b43!important}
+footer.footer .footer-nav svg{color:#4f8b5d!important;flex:0 0 auto!important}
+@media(max-width:720px){footer.footer .footer-top{grid-template-columns:1fr!important;gap:28px!important}footer.footer .footer-nav{gap:11px!important}}
