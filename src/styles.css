@@ -445,3 +445,11 @@ body{overflow-x:hidden}
 .footer-brand>.footer-tagline{display:block;width:100%;max-width:420px;box-sizing:border-box;padding:0;margin:10px 0 0!important;color:#d9efc8!important;font-size:15px!important;font-weight:750;letter-spacing:.35px;line-height:1.6;text-align:left;text-shadow:0 1px 2px #092016}
 @media(max-width:720px){.brand-lockup-footer{column-gap:10px}.brand-lockup-footer .brand-emblem{flex-basis:76px;width:76px;height:76px}.brand-lockup-footer .brand-wordmark{width:calc(100% - 88px);max-width:calc(100% - 88px)}.footer-brand>.footer-tagline{font-size:16px!important;line-height:1.65;margin-top:12px!important}}
 @media(max-width:390px){.brand-lockup-footer .brand-emblem{flex-basis:64px;width:64px;height:64px}.brand-lockup-footer .brand-wordmark{width:calc(100% - 76px);max-width:calc(100% - 76px)}.brand-lockup-footer .footer-tagline{padding:0;font-size:13px}}
+
+/* Use the supplied complete transparent wordmark as a single, undistorted image. */
+.brand-lockup{display:flex;align-items:center;gap:0!important;min-width:0}
+.brand-lockup>.brand-wordmark{display:block;width:270px;height:auto;max-width:100%;object-fit:contain;flex:0 1 auto}
+.brand-lockup>.brand-emblem{display:none!important}
+.brand-lockup-footer>.brand-wordmark{width:250px}
+@media(max-width:720px){.brand-lockup>.brand-wordmark{width:226px}.brand-lockup-footer>.brand-wordmark{width:220px}}
+@media(max-width:390px){.brand-lockup>.brand-wordmark{width:205px}.brand-lockup-footer>.brand-wordmark{width:205px}}
