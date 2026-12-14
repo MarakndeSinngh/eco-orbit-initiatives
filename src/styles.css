@@ -469,3 +469,17 @@ body{overflow-x:hidden}
 .brand-lockup-footer>.brand-wordmark{flex-basis:250px;width:250px;max-width:calc(100% - 80px)}
 @media(max-width:720px){.brand-lockup{gap:8px!important}.brand-lockup>.brand-emblem{flex-basis:58px;width:58px;height:58px}.brand-lockup>.brand-wordmark{flex-basis:210px;width:210px;max-width:calc(100% - 66px)}.brand-lockup-footer>.brand-emblem{flex-basis:60px;width:60px;height:60px}.brand-lockup-footer>.brand-wordmark{flex-basis:210px;width:210px;max-width:calc(100% - 68px)}}
 @media(max-width:390px){.brand-lockup>.brand-emblem{flex-basis:48px;width:48px;height:48px}.brand-lockup>.brand-wordmark{flex-basis:180px;width:180px;max-width:calc(100% - 56px)}}
+
+/* Footer colour refresh: light mint surface with high-contrast forest-green typography. Logo rules intentionally untouched. */
+.footer{background:#edf6f0!important;color:#244b3b!important}
+.footer-brand>p{color:#405f50!important}
+.footer-subbrand{border-left-color:#76a96a!important}
+.footer-subbrand span,.footer-subbrand small{color:#527a52!important}
+.footer-subbrand b{color:#173f30!important}
+.footer-nav h4{color:#173f30!important}
+.footer-nav a,.footer-nav span{color:#385c4b!important}
+.footer-nav a:hover{color:#176b43!important}
+.footer-nav svg{color:#4f8b5d!important}
+.footer-disclaimer{border-top-color:#b8cfc0!important;color:#4a6658!important}
+.footer-bottom{background:#e3efe7!important;border-top-color:#c6d9cc!important}
+.footer-bottom>.wrap{color:#496556!important}
