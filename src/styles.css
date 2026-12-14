@@ -407,3 +407,33 @@ body{overflow-x:hidden}
 .section-heading>p{width:100%;max-width:900px;margin:0;color:#687a70;font-size:13px;line-height:1.8}
 .audience-heading{align-items:flex-start}
 .audience-heading>p{max-width:900px}
+
+
+/* Eco-Orbit SDG alignment cards — custom illustrations, not official UN logo artwork */
+.sdg-section{background:linear-gradient(180deg,#f5faf5 0%,#edf5ef 100%);padding-top:72px;padding-bottom:76px}
+.sdg-heading{align-items:flex-end;margin-bottom:28px}
+.sdg-heading h2{max-width:700px}
+.sdg-heading h2 em{font-style:normal;color:#438257}
+.sdg-heading>p{max-width:390px;margin:0 0 5px;color:#687a70;font-size:13px;line-height:1.8}
+.sdg-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.sdg-card{background:#fff;border:1px solid #e0ebe1;border-radius:17px;overflow:hidden;box-shadow:0 10px 28px rgba(20,59,42,.055);transition:transform .2s ease,box-shadow .2s ease}
+.sdg-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(20,59,42,.11)}
+.sdg-visual{height:166px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;color:#fff}
+.sdg-visual:before,.sdg-visual:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.42);border-radius:50%;width:108px;height:108px}
+.sdg-visual:after{width:142px;height:142px}
+.sdg-icon{width:68px;height:68px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.6);border-radius:50%;z-index:1}
+.sdg-icon svg{width:34px;height:34px;stroke-width:1.7}
+.sdg-number{position:absolute;top:13px;left:15px;font:800 27px 'Plus Jakarta Sans',sans-serif;color:#fff;opacity:.96}
+.sdg-word{position:absolute;bottom:12px;left:14px;font:800 8px/1.35 Inter,sans-serif;letter-spacing:.65px;color:#fff}
+.sdg-3 .sdg-visual{background:linear-gradient(135deg,#3d8f35,#4c9f38 58%,#246d35)}
+.sdg-11 .sdg-visual{background:linear-gradient(135deg,#d87e16,#fd9d24 58%,#a95514)}
+.sdg-12 .sdg-visual{background:linear-gradient(135deg,#98701f,#bf8b2e 58%,#79591d)}
+.sdg-13 .sdg-visual{background:linear-gradient(135deg,#285e35,#3f7e44 58%,#1c5136)}
+.sdg-card-copy{padding:18px 18px 20px}
+.sdg-tag{display:inline-block;padding:5px 8px;border-radius:5px;background:#edf5ef;color:#2d6845;font-size:8px;letter-spacing:.7px;font-weight:850}
+.sdg-card-copy h3{font:750 15px/1.35 'Plus Jakarta Sans',sans-serif;color:#214532;margin:11px 0 8px}
+.sdg-card-copy p{font-size:10px;line-height:1.75;color:#687a70;margin:0}
+.sdg-note{font-size:10px;line-height:1.8;color:#718176;margin:19px 0 0}
+.sdg-note a{display:inline-flex;align-items:center;gap:5px;color:#287249;font-weight:750;margin-left:5px}
+@media(max-width:980px){.sdg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sdg-heading{align-items:flex-start}}
+@media(max-width:620px){.sdg-section{padding:54px 0}.sdg-grid{grid-template-columns:1fr;gap:13px}.sdg-visual{height:138px}.sdg-heading{gap:10px}.sdg-card-copy{padding:16px}.sdg-card-copy h3{font-size:16px}.sdg-card-copy p{font-size:11px}}
