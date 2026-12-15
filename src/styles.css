@@ -655,3 +655,10 @@ footer.footer .footer-nav svg{color:#4f8b5d!important;flex:0 0 auto!important}
 @media(max-width:1100px){.sdg-section .sdg-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:980px){.sdg-section .sdg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.sdg-impact-intro{margin-bottom:18px}.sdg-impact-intro h3{font-size:21px}.sdg-impact-intro p{font-size:13px;line-height:1.75}.sdg-section .sdg-grid{grid-template-columns:1fr;gap:14px}.sdg-section .sdg-card-copy{padding:16px}.sdg-section .sdg-card-copy h3{font-size:16px}.sdg-section .sdg-card-copy p{font-size:12px}}
+
+/* Final mission-card alignment and accessible HTML phrase treatment */
+.purpose-section .core-statement{grid-column:auto}
+.purpose-section .mission-vision-label{position:absolute;top:12px;right:clamp(20px,2.5vw,38px);margin:0}
+.purpose-section .mission-vision-card>p.rethink-recover-power{display:flex;align-items:center;flex-wrap:wrap;gap:8px;width:fit-content;max-width:100%;white-space:normal}
+.rethink-recover-power .rrp-separator{display:inline-flex;align-items:center;justify-content:center;font-weight:400;line-height:1}
+@media(max-width:760px){.purpose-section .mission-vision-card>p.rethink-recover-power{gap:7px}}
