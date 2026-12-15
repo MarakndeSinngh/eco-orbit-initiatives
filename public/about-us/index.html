@@ -88,6 +88,27 @@ h1,h2,h3,p{margin-top:0}.about-hero h1{font:800 clamp(38px,5vw,58px)/1.12 'Plus 
 .rethink-recover-power{display:flex;align-items:center;flex-wrap:wrap;gap:8px;width:fit-content;max-width:100%;white-space:normal}
 .rethink-recover-power .rrp-separator{display:inline-flex;align-items:center;justify-content:center;font-weight:400;line-height:1}
 @media(max-width:760px){.rethink-recover-power{gap:7px}}
+
+/* About Us: tighten mission/vision/core cards and align their content */
+.vision .vision-grid{max-width:1280px;align-items:stretch}
+.vision .vision-card{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:26px clamp(20px,2.2vw,34px)}
+.vision .vision-icon{flex:0 0 auto;margin-bottom:14px}
+.vision .vision-card .eyebrow{display:block;line-height:1.2;margin:0 0 6px}
+.vision .vision-card h3{line-height:1.28;margin:0 0 12px}
+.vision .vision-card p{line-height:1.65}
+.vision .vision-card p.rethink-recover-power{display:flex;align-items:center;flex-wrap:nowrap;gap:6px;width:max-content;max-width:100%;white-space:nowrap;font-size:clamp(16px,1.25vw,19px);line-height:1.35;margin:0 0 10px}
+.vision .rethink-recover-power .rrp-separator{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;font-weight:400;line-height:1}
+@media(max-width:980px) and (min-width:761px){
+ .vision .vision-grid{max-width:100%}
+ .vision .vision-card{padding:24px 20px}
+ .vision .vision-card p.rethink-recover-power{font-size:16px;gap:5px}
+}
+@media(max-width:760px){
+ .vision .vision-grid{align-items:stretch}
+ .vision .vision-card{padding:24px 22px}
+ .vision .vision-card p{font-size:14px;line-height:1.7}
+ .vision .vision-card p.rethink-recover-power{flex-wrap:wrap;white-space:normal;width:fit-content;max-width:100%;font-size:18px;gap:7px}
+}
 </style></head>
 <body>
 <div class="announcement"><div class="wrap announce-inner"><span>🌿 Towards a Circular &amp; Sustainable Tomorrow</span><span>Waste Management · Resource Recovery · Sustainability</span></div></div>
