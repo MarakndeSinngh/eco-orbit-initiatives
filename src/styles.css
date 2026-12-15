@@ -675,6 +675,7 @@ footer.footer .footer-nav svg{color:#4f8b5d!important;flex:0 0 auto!important}
   overflow:hidden;
   box-shadow:0 8px 26px rgba(24,61,43,.045);
 }
+.purpose-section .core-statement{grid-column:auto;border-left:0}
 .purpose-section .mission-vision-card{
   position:relative;
   display:grid;
