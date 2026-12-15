@@ -623,9 +623,9 @@ footer.footer .footer-nav svg{color:#4f8b5d!important;flex:0 0 auto!important}
 .purpose-section .mission-vision-label{font-size:9px;letter-spacing:1.45px;color:#285d43;margin:0 0 8px}
 .purpose-section .mission-vision-card>p{font-size:clamp(13px,1vw,15px);line-height:1.75;color:#4c5c53;margin:0}
 .purpose-section .mission-vision-card>p.rethink-recover-power{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(17px,1.5vw,21px);font-weight:800;line-height:1.45;letter-spacing:-.35px;margin:0 0 12px;white-space:normal}
-.rethink-recover-power span:first-child{color:#244a9b}
-.rethink-recover-power span:nth-of-type(2){color:#15966f}
-.rethink-recover-power span:nth-of-type(3){color:#e6a126}
+.rethink-recover-power .rrp-blue{color:#244a9b}
+.rethink-recover-power .rrp-green{color:#15966f}
+.rethink-recover-power .rrp-orange{color:#e6a126}
 .rethink-recover-power .rrp-separator{color:#738078;font-weight:600}
 @media(max-width:760px){
  .purpose-section .purpose-intro{margin-bottom:25px}
