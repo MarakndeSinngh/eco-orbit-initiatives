@@ -636,3 +636,35 @@ footer.footer .footer-nav svg{color:#4f8b5d!important;flex:0 0 auto!important}
  .purpose-section .mission-vision-card>p{font-size:14px;line-height:1.75}
  .purpose-section .mission-vision-card>p.rethink-recover-power{font-size:18px}
 }
+
+
+/* Final layout and asset corrections for the approved purpose section */
+.purpose-section .purpose-intro{width:100%;max-width:1000px;margin:0 auto 30px}
+.purpose-section .purpose-brand-slogan{display:block;width:100%;max-width:1000px;height:auto;max-height:none;object-fit:contain;margin:0 auto}
+.purpose-section .mission-vision-stack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:0;width:100%;max-width:1180px;margin:0 auto 34px}
+.purpose-section .mission-vision-card{display:flex;flex-direction:column;align-items:flex-start;min-width:0;min-height:0;height:auto;padding:26px clamp(16px,2.4vw,34px);border:0;border-radius:0;background:#fff;box-shadow:none}
+.purpose-section .mission-vision-card+.mission-vision-card:before{content:"";position:absolute;left:0;top:24px;bottom:24px;width:1px;height:auto;background:#e5e9e6}
+.purpose-section .core-statement{grid-column:auto;border-left:0}
+.purpose-section .mission-icon{color:#173f30}
+.purpose-section .vision-statement .mission-icon{color:#a16a52}
+.purpose-section .mission-card-title{color:#173f30}
+.purpose-section .vision-statement .mission-card-title{color:#9a624b}
+.purpose-section .rethink-recover-power .rrp-blue{color:#244a9b}
+.purpose-section .rethink-recover-power .rrp-green{color:#15966f}
+.purpose-section .rethink-recover-power .rrp-orange{color:#e6a126}
+@media(min-width:761px) and (max-width:1024px){
+ .purpose-section .mission-vision-stack{grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+ .purpose-section .mission-vision-card{padding:24px}
+ .purpose-section .core-statement{grid-column:1/-1;border-top:1px solid #e5e9e6}
+ .purpose-section .core-statement:before{display:none}
+}
+@media(max-width:760px){
+ .purpose-section .purpose-intro{margin-bottom:22px}
+ .purpose-section .purpose-brand-slogan{width:100%;max-width:620px;height:auto;object-fit:contain}
+ .purpose-section .mission-vision-stack{grid-template-columns:minmax(0,1fr);gap:0}
+ .purpose-section .mission-vision-card{padding:22px 20px}
+ .purpose-section .mission-vision-card+.mission-vision-card:before{left:20px;right:20px;top:0;bottom:auto;width:auto;height:1px}
+ .purpose-section .core-statement{grid-column:auto;border-top:0}
+ .purpose-section .mission-vision-card>p{font-size:14px;line-height:1.75}
+ .purpose-section .mission-vision-card>p.rethink-recover-power{font-size:18px}
+}
