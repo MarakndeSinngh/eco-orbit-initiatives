@@ -636,3 +636,22 @@ footer.footer .footer-nav svg{color:#4f8b5d!important;flex:0 0 auto!important}
  .purpose-section .mission-vision-card>p{font-size:14px;line-height:1.75}
  .purpose-section .mission-vision-card>p.rethink-recover-power{font-size:18px}
 }
+
+/* Requested homepage brand visuals and mission copy */
+.purpose-brand-slogan{display:block;width:min(100%,1000px);height:auto;max-height:none;object-fit:contain;margin:0 auto}
+.rethink-recover-power-art{display:block;width:min(100%,520px);height:auto;max-height:76px;object-fit:contain;object-position:left center;margin:0 0 12px}
+.purpose-section .mission-vision-card>p.rethink-recover-power{margin:0 0 12px}
+@media(max-width:760px){.rethink-recover-power-art{width:100%;max-width:520px;max-height:64px;margin:0 auto 12px}}
+/* Restored SDG content: five official-goal cards with responsive layout */
+.sdg-impact-intro{max-width:980px;margin:0 0 24px}
+.sdg-impact-intro h3{font:800 clamp(21px,2.1vw,28px)/1.3 'Plus Jakarta Sans',sans-serif;color:#183f2e;margin:0 0 12px;letter-spacing:-.45px}
+.sdg-impact-intro p{max-width:980px;margin:0;color:#53695c;font-size:14px;line-height:1.85}
+.sdg-section .sdg-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.sdg-section .sdg-card{grid-column:auto!important;min-width:0;height:100%;display:flex;flex-direction:column}
+.sdg-section .sdg-visual{flex:0 0 auto;width:100%;aspect-ratio:1/1}
+.sdg-section .sdg-card-copy{flex:1 1 auto;padding:15px 14px 17px}
+.sdg-section .sdg-card-copy h3{font-size:14px;line-height:1.4;overflow-wrap:break-word}
+.sdg-section .sdg-card-copy p{font-size:11px;line-height:1.7}
+@media(max-width:1100px){.sdg-section .sdg-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:980px){.sdg-section .sdg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.sdg-impact-intro{margin-bottom:18px}.sdg-impact-intro h3{font-size:21px}.sdg-impact-intro p{font-size:13px;line-height:1.75}.sdg-section .sdg-grid{grid-template-columns:1fr;gap:14px}.sdg-section .sdg-card-copy{padding:16px}.sdg-section .sdg-card-copy h3{font-size:16px}.sdg-section .sdg-card-copy p{font-size:12px}}
