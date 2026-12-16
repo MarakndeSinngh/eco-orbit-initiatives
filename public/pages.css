@@ -18,3 +18,37 @@
 
 /* About Us dropdown — inline chevron and centered two-link panel */
 .nav-dropdown{position:relative;display:flex;align-items:center;flex:0 0 auto}.nav-dropdown-toggle{display:inline-flex;flex-direction:row;align-items:center;justify-content:center;gap:6px;padding:10px 0;border:0;background:transparent;color:inherit;font:inherit;font-size:12px;font-weight:inherit;line-height:1.2;white-space:nowrap;cursor:pointer}.nav-dropdown-toggle svg{display:block;width:9px;height:6px;flex:0 0 auto;stroke:currentColor;stroke-width:1.8;fill:none;transition:transform .18s ease}.nav-dropdown.dropdown-open>.nav-dropdown-toggle svg{transform:rotate(180deg)}.nav-submenu{display:flex;flex-direction:column;position:absolute;top:calc(100% + 4px);left:50%;min-width:190px;padding:7px;background:#fff;border:1px solid #dfeae2;border-radius:11px;box-shadow:0 12px 28px rgba(23,61,43,.14);z-index:70;transform:translateX(-50%);opacity:0;visibility:hidden;transition:opacity .18s ease,visibility .18s ease}.nav-dropdown:hover .nav-submenu,.nav-dropdown:focus-within .nav-submenu,.nav-dropdown.dropdown-open .nav-submenu{opacity:1;visibility:visible}.nav-submenu a{display:block;padding:11px 12px;border-radius:7px;color:#315b43;font-size:12px;font-weight:700;white-space:nowrap}.nav-submenu a:hover,.nav-submenu a:focus-visible{background:#edf6ef;color:#1b6b43;outline:none}.nav-dropdown-toggle:focus-visible{outline:2px solid #438257;outline-offset:3px;border-radius:4px}@media(max-width:760px){.nav-dropdown{display:flex;flex-direction:column;align-items:stretch;width:100%;border-bottom:1px solid #e6eee8}.nav-dropdown-toggle{display:flex;width:100%;justify-content:space-between;padding:12px 5px;font-size:12px}.nav-submenu{position:static;min-width:0;width:100%;padding:0 0 8px;transform:none;border:0;border-radius:0;box-shadow:none;background:transparent;opacity:1;visibility:visible}.nav-dropdown:not(.dropdown-open) .nav-submenu{display:none}.nav-dropdown.dropdown-open .nav-submenu{display:flex}.nav-submenu a{padding:11px 14px 11px 22px;background:#eef6f0;border-radius:7px}}
+
+/* ECO-ORBIT HEADER STABILITY — centralized typography and layout contract */
+@media (min-width:1101px){
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}
+.header-inner>.brand-lockup{flex:0 0 auto;min-width:0}
+.header-inner>.nav,.header-inner>nav.nav{display:flex;flex:1 1 auto;min-width:0;align-items:center;justify-content:space-between;gap:6px;flex-wrap:nowrap;white-space:nowrap;font-family:Inter,Arial,sans-serif;font-size:14px;font-weight:600;line-height:1.2}
+.header-inner>.nav>a,.header-inner>.nav>.nav-dropdown,.header-inner>.nav>.nav-dropdown>a,.header-inner>.nav>.nav-dropdown-toggle,.header-inner>.nav>.nav-dropdown-toggle span,.header-inner>.nav>.nav-cta{flex:0 0 auto;font-family:Inter,Arial,sans-serif;font-size:14px!important;font-weight:600!important;line-height:1.2!important;white-space:nowrap}
+.header-inner>.nav .nav-dropdown-toggle{display:inline-flex;align-items:center;gap:5px;padding:8px 0}
+.header-inner>.nav .nav-cta{display:inline-flex;align-items:center;justify-content:center;padding:9px 10px}
+.header-inner>.theme-switcher{flex:0 0 auto;margin:0 0 0 4px;align-self:center}
+.header-inner>.theme-switcher .theme-trigger{font-family:Inter,Arial,sans-serif;font-size:14px!important;font-weight:600!important;line-height:1.2!important;white-space:nowrap;padding:8px 9px}
+.header-inner>.mobile-toggle{display:none}
+}
+@media (max-width:1100px){
+.header-inner{display:flex;align-items:center;gap:8px}
+.header-inner>.mobile-toggle{display:block;flex:0 0 auto}
+.header-inner>.nav,.header-inner>nav.nav{display:none;position:absolute;top:100%;left:0;right:0;z-index:80;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;min-width:0;max-height:calc(100vh - 90px);overflow-y:auto;padding:14px 22px 22px;background:#f8faf8;box-shadow:0 18px 30px #173d2a20;white-space:normal}
+.header-inner>.nav.open,.header-inner>nav.nav.open{display:flex}
+.header-inner>.nav>a,.header-inner>.nav>.nav-dropdown,.header-inner>.nav>.nav-dropdown-toggle,.header-inner>.nav .nav-submenu a,.header-inner>.nav>.nav-cta{font-family:Inter,Arial,sans-serif;font-size:14px!important;font-weight:600!important;line-height:1.35!important}
+.header-inner>.nav>a{padding:12px 5px;white-space:normal}
+.header-inner>.nav .nav-cta{justify-content:center;margin-top:8px}
+.header-inner>.nav .nav-dropdown{display:flex;flex-direction:column;align-items:stretch;width:100%}
+.header-inner>.nav .nav-dropdown-toggle{display:flex;width:100%;justify-content:space-between;padding:12px 5px;font-size:14px!important}
+.header-inner>.nav .nav-submenu{position:static;left:auto;top:auto;min-width:0;width:100%;transform:none;padding:4px 8px 8px;border:0;border-radius:0;box-shadow:none;background:#f1f7f2}
+.header-inner>.nav .nav-submenu a{display:block;padding:11px 12px;white-space:normal}
+.header-inner>.theme-switcher{flex:0 0 auto;margin-left:auto;align-self:center}
+.header-inner>.theme-switcher .theme-trigger{font-family:Inter,Arial,sans-serif;font-size:14px!important;font-weight:600!important;line-height:1.2!important;white-space:nowrap;padding:8px 9px}
+}
+
+/* Keep dropdown label text on the same mobile-menu type scale as its links. */
+@media (max-width:1100px){
+.header-inner>.nav .nav-dropdown-trigger span,
+.header-inner>.nav .nav-dropdown-toggle span{font-family:Inter,Arial,sans-serif;font-size:14px!important;font-weight:600!important;line-height:1.35!important}
+}
