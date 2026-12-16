@@ -87,6 +87,29 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
 .si-cta.is-pending{background:#d8e8dc;color:#456651;border:1px dashed #a5c2ad;cursor:not-allowed;box-shadow:none}
 .si-cta-status{min-height:18px;margin:14px 0 0;color:#d9ecde;font-size:11px;line-height:1.6}
 .si-cta-status a{color:#fff;text-decoration:underline}
+
+/* Media & community collaboration — scoped to the Social Impact page */
+.si-media{padding:72px 0;background:linear-gradient(180deg,#f7fbf7 0%,#edf6ef 100%)}
+.si-media-panel{padding:clamp(26px,4vw,44px);border:1px solid #d6e7da;border-radius:24px;background:radial-gradient(circle at 92% 5%,#b8dfc333,transparent 34%),linear-gradient(135deg,#fff,#f5faf6);box-shadow:0 16px 40px rgba(20,62,41,.08)}
+.si-media-intro{max-width:850px;margin:0 auto 34px;text-align:center}
+.si-media-intro .si-eyebrow{justify-content:center}
+.si-media-intro h2{margin:13px 0 16px;color:#1c4932;font:800 clamp(30px,4vw,42px)/1.15 'Plus Jakarta Sans',sans-serif;letter-spacing:-1.1px}
+.si-media-intro p{margin:0 auto 12px;color:#5f7466;font-size:14px;line-height:1.85}
+.si-media-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.si-media-card{display:flex;flex-direction:column;min-width:0;padding:25px 23px 24px;border:1px solid #d9e9dd;border-radius:18px;background:#fff;box-shadow:0 10px 26px rgba(20,62,41,.07);transition:transform .2s,box-shadow .2s,border-color .2s}
+.si-media-card:hover{transform:translateY(-4px);border-color:#b9d8c1;box-shadow:0 17px 32px rgba(20,62,41,.12)}
+.si-media-icon{display:grid;place-items:center;width:52px;height:52px;margin-bottom:19px;border:1px solid #d4e9d9;border-radius:15px;background:linear-gradient(145deg,#eff8f1,#e2f1e6);color:#28764e}
+.si-media-icon svg{width:27px;height:27px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.si-media-card h3{margin:0 0 11px;color:#214b34;font:800 17px/1.4 'Plus Jakarta Sans',sans-serif}
+.si-media-card p{margin:0;color:#65766b;font-size:13px;line-height:1.82}
+.si-media-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;margin-top:24px;padding:24px 26px;border:1px solid #cfe3d4;border-radius:17px;background:linear-gradient(115deg,#eaf5ed,#dcefe1)}
+.si-media-cta-copy h3{margin:0 0 5px;color:#1d5136;font:800 19px/1.3 'Plus Jakarta Sans',sans-serif}
+.si-media-cta-copy p{margin:0;color:#5d7565;font-size:12px;line-height:1.6}
+.si-media-button{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:13px 20px;border:1px solid #1f6a43;border-radius:11px;background:#1f6a43;color:#fff;text-decoration:none;font-size:12px;font-weight:850;box-shadow:0 8px 18px rgba(23,76,54,.15);transition:transform .2s,background .2s,box-shadow .2s}
+.si-media-button:hover{transform:translateY(-2px);background:#174c36;box-shadow:0 12px 24px rgba(23,76,54,.2)}
+.si-media-button svg{width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:760px){.si-media{padding:52px 0}.si-media-panel{padding:24px 18px;border-radius:19px}.si-media-intro{text-align:left;margin-bottom:25px}.si-media-intro .si-eyebrow{justify-content:flex-start}.si-media-grid{grid-template-columns:1fr;gap:12px}.si-media-card{padding:21px 19px}.si-media-cta{align-items:stretch;padding:21px 19px}.si-media-button{width:100%}}
+
 @media(max-width:1050px){.si-benefit-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.si-hero-grid{gap:20px}.si-orbit-art{transform:scale(.9)}}
 @media(max-width:760px){.si-wrap{width:min(100% - 36px,600px)}.si-hero{padding:48px 0 42px}.si-hero-grid{grid-template-columns:1fr;gap:20px}.si-hero h1{font-size:clamp(36px,9vw,48px);letter-spacing:-1.2px}.si-hero-copy{font-size:14px}.si-orbit-art{min-height:245px;transform:scale(.88);margin:-8px 0}.si-chip-a{left:5%}.si-chip-b{right:2%}.si-section{padding:54px 0}.si-heading{margin-bottom:25px;text-align:left}.si-project-grid,.si-process-grid{grid-template-columns:1fr;gap:14px}.si-card{padding:23px 21px}.si-process-grid{gap:16px}.si-step-arrow{top:auto;right:50%;bottom:-21px;transform:translateX(50%) rotate(90deg)}.si-benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.si-benefit{padding:18px 15px}.si-goals-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.si-goal{padding:22px 13px}.si-goal strong{font-size:28px}.si-join{padding:48px 0}.si-cta-grid{grid-template-columns:1fr;gap:10px}.si-cta{min-height:72px}}
 @media(max-width:390px){.si-wrap{width:calc(100% - 30px)}.si-benefit-grid,.si-goals-grid{grid-template-columns:1fr}.si-benefit{display:grid;grid-template-columns:46px 1fr;column-gap:13px;align-items:start}.si-benefit .si-icon{grid-row:span 2;margin:0}.si-benefit h3{margin:1px 0 5px}.si-benefit p{grid-column:2}.si-orbit-art{transform:scale(.78);margin:-18px 0}}
@@ -126,6 +149,47 @@ html{scroll-behavior:smooth;scroll-padding-top:105px}
 <a class="si-cta is-pending" data-form="changeMakers" role="link" aria-disabled="true" tabindex="0">Apply for 100 Change Makers <small>Form link pending configuration</small></a>
 <a class="si-cta is-pending" data-form="schoolDrive" role="link" aria-disabled="true" tabindex="0">Organize a School Drive <small>Form link pending configuration</small></a>
 </div><p class="si-cta-status" id="formConfigStatus" role="status" aria-live="polite">Google Form links are awaiting configuration. These buttons will activate when the official URLs are added.</p></div></div></section>
+
+<section class="si-media" id="media-community">
+  <div class="si-wrap">
+    <div class="si-media-panel">
+      <div class="si-media-intro">
+        <div class="si-eyebrow">MEDIA · INFLUENCERS &amp; COMMUNITY VOICES</div>
+        <h2>Help Us Amplify the Change</h2>
+        <p>Real change begins when good stories reach the right people. At The Eco Orbit Initiative, we are turning discarded E-waste into educational opportunities for young girls while building a cleaner, greener community.</p>
+        <p>We invite local journalists, bloggers, YouTubers, and social media creators to visit our collection drives, interact with our 100 Change Makers, and share stories of grassroots environmental and social impact.</p>
+      </div>
+      <div class="si-media-grid">
+        <article class="si-media-card">
+          <div class="si-media-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h13a2 2 0 0 1 2 2v12H6a2 2 0 0 1-2-2V5Z"/><path d="M8 9h7M8 13h7M8 17h4M4 8H2v11a2 2 0 0 0 2 2h13"/></svg></div>
+          <h3>Cover a Story</h3>
+          <p>Get exclusive access to our school workshops (Climate Superhero Drive) and community E-waste camps.</p>
+        </article>
+        <article class="si-media-card">
+          <div class="si-media-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3z"/></svg></div>
+          <h3>Collaborate as a Creator</h3>
+          <p>Use your voice to inspire youth and families to recycle responsibly and support Ek Aur Beti.</p>
+        </article>
+        <article class="si-media-card">
+          <div class="si-media-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></svg></div>
+          <h3>Press &amp; Media Inquiries</h3>
+          <p>Want to feature our mission or interview our founder? Connect with us directly.</p>
+        </article>
+      </div>
+      <div class="si-media-cta">
+        <div class="si-media-cta-copy">
+          <h3>Let’s Tell the Story Together</h3>
+          <p>For media features, creator partnerships and community collaborations, get in touch with our team.</p>
+        </div>
+        <a class="si-media-button" href="mailto:ecoorbitinitiatives@gmail.com?subject=Media%20%26%20Community%20Collaboration%20Inquiry">
+          Connect for Media &amp; Collaborations
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
 </main>
 <footer class="footer"><div class="wrap footer-inner"><p>© 2026 Eco-Orbit Initiatives · Gorakhpur, Uttar Pradesh</p><p><a href="/">Home</a> · <a href="/about-us/">About Us</a> · <a href="/what-we-do.html">What We Do</a> · <a href="/projects.html">Our Projects</a> · <a href="/social-impact/">Social Impact</a></p></div></footer>
 <script src="/social-impact-forms.js"></script>
