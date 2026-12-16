@@ -64,37 +64,37 @@ h1,h2,h3,p{margin-top:0}.about-hero h1{font:800 clamp(38px,5vw,58px)/1.12 'Plus 
 <style>
 /* Meet the Founder page-only premium cover and identity */
 .founder-cover{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(112deg,#fbfdfb 0%,#f2f8f3 55%,#e8f2ea 100%);border-bottom:1px solid #e3ece5}
-.founder-cover-inner{width:min(1180px,calc(100% - 48px));min-height:440px;margin:auto;display:grid;grid-template-columns:1.08fr .92fr;align-items:stretch}
-.founder-cover-copy{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;padding:44px 22px 42px 0}
-.founder-sdg{width:min(360px,82%);height:auto;display:block;object-fit:contain;object-position:left center;margin:0 0 22px}
-.founder-cover-quote{max-width:650px;margin:0;color:#203f32;font:700 clamp(18px,2vw,25px)/1.48 Inter,sans-serif;letter-spacing:-.25px}
-.founder-cover-badges{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
-.founder-cover-badge{display:inline-flex;align-items:center;gap:7px;padding:9px 13px;border:1px solid #cdded1;border-radius:999px;background:#f5faf6;color:#315a43;font-size:11px;font-weight:750;line-height:1.2;white-space:nowrap}
+.founder-cover-inner{width:min(1440px,calc(100% - 88px));min-height:520px;margin:auto;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:center;gap:clamp(28px,3.2vw,54px)}
+.founder-cover-copy{position:relative;z-index:2;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-width:0;padding:42px 0}
+.founder-sdg{width:min(430px,100%);height:auto;max-height:none;display:block;object-fit:contain;object-position:left center;margin:0 0 clamp(22px,2.2vw,32px)}
+.founder-cover-quote{max-width:850px;margin:0;color:#183f30;font:750 clamp(22px,2.1vw,32px)/1.38 Inter,sans-serif;letter-spacing:-.5px;text-align:left;text-wrap:pretty}
+.founder-cover-badges{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px;margin-top:clamp(22px,2.4vw,32px)}
+.founder-cover-badge{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border:1px solid #c9dfd0;border-radius:999px;background:rgba(247,252,248,.96);color:#244d38;font-size:14px;font-weight:750;line-height:1.25;white-space:nowrap;box-shadow:0 2px 8px rgba(27,73,47,.035)}
 .founder-cover-badge:before{content:"";width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#4a9367}
 .founder-cover-visual{position:relative;min-height:440px;align-self:stretch;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:18px 12px;background:linear-gradient(90deg,rgba(244,249,245,.45),rgba(232,242,234,.12))}
 .founder-cover-visual:before{content:"";position:absolute;inset:0 auto 0 -2px;width:16%;z-index:1;background:linear-gradient(90deg,#f4f9f5 0%,rgba(244,249,245,.58) 35%,rgba(244,249,245,0) 100%);pointer-events:none}
-.founder-cover-photo{position:relative;z-index:0;display:block;width:100%;height:auto;min-height:0;max-height:404px;object-fit:contain;object-position:center;filter:contrast(1.025) saturate(1.035);}
+.founder-cover-photo{position:relative;z-index:0;display:block;width:100%;height:auto;max-height:540px;aspect-ratio:3/4;object-fit:cover;object-position:center 28%;filter:contrast(1.025) saturate(1.035);border-radius:22px;}
 .founder-identity{padding:31px 20px 34px;text-align:center;background:#fff;border-bottom:1px solid #e9efea}
 .founder-identity-name{margin:0;color:#18345e;font:700 clamp(32px,4.2vw,46px)/1.18 "Playfair Display",Georgia,serif;letter-spacing:-.7px}
 .founder-identity-role{margin:7px 0 8px;color:#27846f;font:600 clamp(18px,2.3vw,25px)/1.35 Inter,sans-serif}
 .founder-identity-credentials{margin:0;color:#515b61;font:400 clamp(13px,1.5vw,17px)/1.6 Inter,sans-serif;letter-spacing:.05px}
 .founder-photo-caption{display:none!important}
 @media(max-width:760px){
- .founder-cover-inner{width:100%;min-height:0;grid-template-columns:1fr}
+ .founder-cover-inner{width:100%;min-height:0;grid-template-columns:1fr;gap:0}
  .founder-cover-copy{padding:34px 22px 25px}
  .founder-sdg{width:min(320px,88%);margin-bottom:17px}
- .founder-cover-quote{font-size:17px;line-height:1.55}
+ .founder-cover-quote{max-width:100%;font-size:clamp(20px,5.2vw,25px);line-height:1.42;letter-spacing:-.35px}
  .founder-cover-badges{gap:8px;margin-top:18px}
- .founder-cover-badge{font-size:10px;padding:8px 10px}
+ .founder-cover-badge{font-size:12px;padding:10px 13px}
  .founder-cover-visual{min-height:0;height:auto;padding:0 22px 24px;background:transparent}
  .founder-cover-visual:before{display:none}
- .founder-cover-photo{width:min(100%,370px);height:auto;min-height:0;max-height:420px;object-fit:contain;object-position:center;border-radius:17px;margin:0 auto;box-shadow:0 12px 32px #183d2b16}
+ .founder-cover-photo{width:min(100%,480px);height:auto;aspect-ratio:3/4;max-height:none;object-fit:cover;object-position:center 28%;border-radius:17px;margin:0 auto;box-shadow:0 12px 32px #183d2b16}
  .founder-identity{padding:25px 15px 28px}
  .founder-identity-name{font-size:32px}
  .founder-identity-role{font-size:18px}
  .founder-identity-credentials{font-size:12px;line-height:1.65}
 }
-@media(max-width:380px){.founder-cover-copy{padding-left:17px;padding-right:17px}.founder-cover-badges{gap:6px}.founder-cover-badge{font-size:9px;padding:7px 8px}}
+@media(max-width:380px){.founder-cover-copy{padding-left:17px;padding-right:17px}.founder-cover-badges{gap:7px}.founder-cover-badge{font-size:11px;padding:9px 11px}}
 @media(prefers-reduced-motion:reduce){.founder-cover *{scroll-behavior:auto}}
 </style>
 </head>
@@ -110,7 +110,7 @@ h1,h2,h3,p{margin-top:0}.about-hero h1{font:800 clamp(38px,5vw,58px)/1.12 'Plus 
 <section class="founder-cover" aria-label="Founder sustainability mission">
  <div class="founder-cover-inner">
   <div class="founder-cover-copy">
-   <img class="founder-sdg" src="/images/founder-sdg-wheel.webp" alt="Sustainable Development Goals colour wheel and Sustainable Development Goals label">
+   <img class="founder-sdg" src="/assets/Sustainable%20Development%20Goals%20Logo.png" alt="Sustainable Development Goals logo" width="1200" height="600" loading="eager" decoding="async">
    <p class="founder-cover-quote">"Turning everyday action into lasting impact—bridging environmental stewardship, inclusive leadership, and education to build a cleaner, fairer tomorrow."</p>
    <div class="founder-cover-badges" aria-label="Founder focus areas">
     <span class="founder-cover-badge">E-Waste Recycling</span>
@@ -118,7 +118,7 @@ h1,h2,h3,p{margin-top:0}.about-hero h1{font:800 clamp(38px,5vw,58px)/1.12 'Plus 
     <span class="founder-cover-badge">UN SDGs Aligned</span>
    </div>
   </div>
-  <div class="founder-cover-visual"><img class="founder-cover-photo" src="/images/founder-gardening.webp" alt="Chanda Goswami caring for a plant as part of her sustainability work"></div>
+  <div class="founder-cover-visual"><img class="founder-cover-photo" src="/assets/chanda-goswami-original.webp" alt="Chanda Goswami tending a flower in the Eco-Orbit garden while holding her book" width="1152" height="1536" loading="eager" fetchpriority="high" decoding="async"></div>
  </div>
 </section>
 <section class="founder-identity" aria-label="Founder identity">
