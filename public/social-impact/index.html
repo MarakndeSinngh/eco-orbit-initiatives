@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Discover how The Eco Orbit Initiative turns responsible E-waste management into education, community leadership and climate action.">
+<meta name="theme-color" content="#174c36">
+<title>Social Impact | The Eco Orbit Initiative</title>
+<link rel="stylesheet" href="/pages.css"><link rel="stylesheet" href="/theme-switcher.css">
+<style>
+:root{--si-forest:#174c36;--si-deep:#103b2b;--si-emerald:#28764e;--si-green:#3b9665;--si-mint:#eaf5ed;--si-pale:#f5faf6;--si-ink:#203d2d;--si-muted:#65786c;--si-line:#dce9df;--si-shadow:0 14px 36px rgba(20,62,41,.09)}
+html{scroll-behavior:smooth;scroll-padding-top:105px}
+.si-wrap{width:min(1160px,calc(100% - 48px));margin:0 auto}
+.si-hero{position:relative;isolation:isolate;overflow:hidden;padding:76px 0 72px;background:radial-gradient(circle at 82% 24%,#78b88a55 0,transparent 27%),radial-gradient(circle at 8% 100%,#70b58b55 0,transparent 32%),linear-gradient(120deg,#103b2b,#1c6543 56%,#174c36);color:#fff}
+.si-hero:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.12;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:52px 52px;mask-image:linear-gradient(90deg,#000,transparent 90%)}
+.si-hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr);gap:42px;align-items:center}
+.si-eyebrow{display:inline-flex;align-items:center;gap:8px;color:#438257;font-size:10px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}
+.si-hero .si-eyebrow{color:#c5e8cc}
+.si-eyebrow:before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+.si-hero h1{max-width:780px;margin:18px 0 20px;color:#fff;font:800 clamp(38px,5.4vw,66px)/1.08 'Plus Jakarta Sans',sans-serif;letter-spacing:-2px}
+.si-hero h1 span{color:#b9e4bd}
+.si-hero-copy{max-width:740px;margin:0;color:#e2f0e6;font-size:16px;line-height:1.85}
+.si-hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.si-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:13px 19px;border:1px solid transparent;border-radius:11px;font-size:12px;font-weight:800;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s}
+.si-btn:hover{transform:translateY(-2px)}
+.si-btn-light{background:#fff;color:#194b34;box-shadow:0 8px 22px #092c1c38}
+.si-btn-ghost{border-color:#ffffff70;background:#ffffff12;color:#fff}
+.si-orbit-art{position:relative;display:grid;place-items:center;min-height:310px}
+.si-orbit-ring{position:absolute;width:260px;height:260px;border:1px solid #c2e7c766;border-radius:50%;transform:rotate(-24deg) scaleY(.72)}
+.si-orbit-ring:before,.si-orbit-ring:after{content:"";position:absolute;inset:25px;border:1px solid #c2e7c755;border-radius:50%;transform:rotate(50deg)}
+.si-orbit-ring:after{inset:50px;transform:rotate(-40deg)}
+.si-orbit-core{position:relative;display:grid;place-items:center;width:158px;height:158px;border:1px solid #ffffff65;border-radius:50%;background:radial-gradient(circle at 35% 28%,#b9e6b7,#55a876 50%,#216242 100%);box-shadow:0 0 0 18px #ffffff0c,0 22px 55px #092b1d55}
+.si-orbit-core svg{width:82px;height:82px;stroke:#fff;stroke-width:1.25;fill:none}
+.si-orbit-chip{position:absolute;display:flex;align-items:center;gap:8px;padding:10px 13px;border:1px solid #ffffff55;border-radius:12px;background:#ffffffed;color:#20543a;box-shadow:0 10px 26px #0a2e1f35;font-size:11px;font-weight:800}
+.si-orbit-chip svg{width:18px;height:18px;stroke:#28764e;fill:none}
+.si-chip-a{top:23px;left:0}.si-chip-b{right:-4px;top:105px}.si-chip-c{bottom:17px;left:18px}
+.si-section{padding:76px 0}
+.si-section-alt{background:#f5faf6}
+.si-heading{max-width:760px;margin:0 auto 36px;text-align:center}
+.si-heading h2{margin:12px 0 12px;color:#1c4932;font:800 clamp(28px,3.6vw,40px)/1.16 'Plus Jakarta Sans',sans-serif;letter-spacing:-1.1px}
+.si-heading p{margin:0;color:var(--si-muted);font-size:14px;line-height:1.8}
+.si-project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.si-card{position:relative;display:flex;flex-direction:column;min-width:0;padding:27px 25px 25px;border:1px solid var(--si-line);border-radius:20px;background:#fff;box-shadow:var(--si-shadow);transition:transform .22s,box-shadow .22s,border-color .22s}
+.si-card:hover{transform:translateY(-5px);border-color:#bfd9c5;box-shadow:0 20px 42px rgba(20,62,41,.13)}
+.si-card-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}
+.si-icon{display:grid;place-items:center;width:58px;height:58px;border:1px solid #d5e9da;border-radius:17px;background:linear-gradient(145deg,#f0f8f1,#e3f1e6);color:#28764e}
+.si-icon svg{width:31px;height:31px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.si-number{color:#80a88b;font-size:11px;font-weight:850;letter-spacing:1.2px}
+.si-card h3{margin:0 0 10px;color:#214b34;font:800 20px/1.3 'Plus Jakarta Sans',sans-serif}
+.si-tagline{margin:0 0 15px;color:#338055;font-size:13px;font-weight:800;line-height:1.55}
+.si-card p:last-child{margin:0;color:#65766b;font-size:13px;line-height:1.82}
+.si-process-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;align-items:stretch}
+.si-step-wrap{position:relative;min-width:0}
+.si-step{height:100%;padding:28px 25px;border:1px solid #d8e9dc;border-radius:18px;background:linear-gradient(145deg,#fff,#f3faf4);box-shadow:0 10px 28px #1a56300b}
+.si-step-head{display:flex;align-items:center;gap:14px;margin-bottom:17px}
+.si-step-icon{display:grid;place-items:center;flex:0 0 54px;width:54px;height:54px;border-radius:16px;background:#e1f1e5;color:#28764e}
+.si-step-icon svg{width:28px;height:28px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.si-step-index{display:block;margin-bottom:3px;color:#6a9b77;font-size:10px;font-weight:850;letter-spacing:1.2px}
+.si-step h3{margin:0;color:#214b34;font:800 19px 'Plus Jakarta Sans',sans-serif}
+.si-step p{margin:0;color:#65766b;font-size:13px;line-height:1.8}
+.si-step-arrow{position:absolute;top:50%;right:-30px;z-index:2;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#dff0e3;color:#28764e;transform:translateY(-50%)}
+.si-step-arrow svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2}
+.si-benefit-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.si-benefit{min-width:0;padding:23px 18px;border:1px solid #dce9df;border-radius:17px;background:#fff;box-shadow:0 8px 24px #174c360a;transition:transform .2s,box-shadow .2s}
+.si-benefit:hover{transform:translateY(-4px);box-shadow:0 15px 30px #174c3618}
+.si-benefit .si-icon{width:48px;height:48px;margin-bottom:18px;border-radius:14px}
+.si-benefit .si-icon svg{width:25px;height:25px}
+.si-benefit h3{margin:0 0 9px;color:#214b34;font:800 15px/1.4 'Plus Jakarta Sans',sans-serif}
+.si-benefit p{margin:0;color:#68796e;font-size:12px;line-height:1.75}
+.si-goals{background:linear-gradient(180deg,#edf6ef,#f8fbf8)}
+.si-goals-label{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border:1px solid #cce3d1;border-radius:99px;background:#e4f2e7;color:#2b7149;font-size:10px;font-weight:850;letter-spacing:1px;text-transform:uppercase}
+.si-goals-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px;margin-top:32px}
+.si-goal{position:relative;overflow:hidden;min-width:0;padding:27px 20px 24px;border:1px solid #d2e5d7;border-radius:18px;background:#fff;text-align:center;box-shadow:0 12px 28px #174c360d}
+.si-goal:before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#28764e,#83bd8d)}
+.si-goal-icon{display:grid;place-items:center;width:43px;height:43px;margin:0 auto 12px;border-radius:13px;background:#eaf5ed;color:#2e8052}
+.si-goal-icon svg{width:23px;height:23px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.si-goal strong{display:block;margin-bottom:9px;color:#1c5538;font:800 clamp(27px,3vw,36px)/1.1 'Plus Jakarta Sans',sans-serif;letter-spacing:-1px}
+.si-goal p{max-width:210px;margin:0 auto;color:#63766a;font-size:12px;line-height:1.7}
+.si-join{padding:66px 0;background:linear-gradient(125deg,#123d2d,#1c6543 56%,#174c36)}
+.si-join-panel{padding:clamp(28px,4vw,48px);border:1px solid #ffffff36;border-radius:22px;background:radial-gradient(circle at 90% 0,#a5d6a033,transparent 38%),#ffffff0b}
+.si-join .si-eyebrow{color:#c3e8c9}
+.si-join h2{margin:13px 0 12px;color:#fff;font:800 clamp(30px,4vw,42px)/1.15 'Plus Jakarta Sans',sans-serif;letter-spacing:-1px}
+.si-join-copy{max-width:780px;margin:0;color:#e0efe4;font-size:14px;line-height:1.8}
+.si-cta-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:27px}
+.si-cta{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-height:86px;padding:16px;border:1px solid #ffffff24;border-radius:13px;background:#55b982;color:#103d2b;text-align:center;font-size:13px;font-weight:850;line-height:1.4;transition:transform .2s,background .2s,box-shadow .2s}
+.si-cta:hover:not(.is-pending){transform:translateY(-3px);background:#74cf9a;box-shadow:0 12px 24px #082c1d45}
+.si-cta small{font-size:10px;font-weight:750;opacity:.82}
+.si-cta.is-pending{background:#d8e8dc;color:#456651;border:1px dashed #a5c2ad;cursor:not-allowed;box-shadow:none}
+.si-cta-status{min-height:18px;margin:14px 0 0;color:#d9ecde;font-size:11px;line-height:1.6}
+.si-cta-status a{color:#fff;text-decoration:underline}
+@media(max-width:1050px){.si-benefit-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.si-hero-grid{gap:20px}.si-orbit-art{transform:scale(.9)}}
+@media(max-width:760px){.si-wrap{width:min(100% - 36px,600px)}.si-hero{padding:48px 0 42px}.si-hero-grid{grid-template-columns:1fr;gap:20px}.si-hero h1{font-size:clamp(36px,9vw,48px);letter-spacing:-1.2px}.si-hero-copy{font-size:14px}.si-orbit-art{min-height:245px;transform:scale(.88);margin:-8px 0}.si-chip-a{left:5%}.si-chip-b{right:2%}.si-section{padding:54px 0}.si-heading{margin-bottom:25px;text-align:left}.si-project-grid,.si-process-grid{grid-template-columns:1fr;gap:14px}.si-card{padding:23px 21px}.si-process-grid{gap:16px}.si-step-arrow{top:auto;right:50%;bottom:-21px;transform:translateX(50%) rotate(90deg)}.si-benefit-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.si-benefit{padding:18px 15px}.si-goals-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.si-goal{padding:22px 13px}.si-goal strong{font-size:28px}.si-join{padding:48px 0}.si-cta-grid{grid-template-columns:1fr;gap:10px}.si-cta{min-height:72px}}
+@media(max-width:390px){.si-wrap{width:calc(100% - 30px)}.si-benefit-grid,.si-goals-grid{grid-template-columns:1fr}.si-benefit{display:grid;grid-template-columns:46px 1fr;column-gap:13px;align-items:start}.si-benefit .si-icon{grid-row:span 2;margin:0}.si-benefit h3{margin:1px 0 5px}.si-benefit p{grid-column:2}.si-orbit-art{transform:scale(.78);margin:-18px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.si-card,.si-benefit,.si-btn,.si-cta{transition:none}}
+</style>
+</head>
+<body>
+<div class="announcement"><div class="wrap announce-inner"><span>🌿 Towards a Circular &amp; Sustainable Tomorrow</span><span>Waste Management · Resource Recovery · Sustainability</span></div></div>
+<header class="header"><div class="wrap header-inner"><a class="brand-lockup" href="/" aria-label="Eco-Orbit Initiatives home"><img class="brand-emblem" src="/eco-orbit-logo.webp" alt=""/><img class="brand-wordmark" src="/eco-orbit-wordmark.webp" alt="ECO ORBIT INITIATIVES — Towards a Circular and Sustainable Tomorrow"/></a><button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">☰</button><nav class="nav main-nav" id="mainNav"><a href="/">Home</a><div class="nav-dropdown" id="aboutDropdown"><button type="button" class="nav-dropdown-toggle" aria-label="About Us submenu" aria-haspopup="true" aria-expanded="false" aria-controls="aboutSubmenu"><span>About Us</span><svg viewBox="0 0 12 8" aria-hidden="true"><path d="m1 1.25 5 5 5-5"/></svg></button><div class="nav-submenu" id="aboutSubmenu"><a href="/about-us/">About Us</a><a href="/meet-the-founder/">Meet The Founder</a></div></div><a href="/what-we-do.html">What We Do</a><a href="/projects.html">Our Projects</a><a href="/social-impact/">Social Impact</a><a href="/compliance.html">Certifications</a><a href="/get-involved.html">Get Involved</a><a href="/pickup.html">Contact</a><a class="nav-cta" href="/pickup.html">Book a Pickup →</a></nav></div></header>
+<main>
+<section class="si-hero" id="top"><div class="si-wrap si-hero-grid"><div><div class="si-eyebrow">SOCIAL IMPACT · PEOPLE &amp; PLANET</div><h1>Beyond Sustainability: <span>Turning Waste into Opportunity</span></h1><p class="si-hero-copy">At The Eco Orbit Initiative, we believe every discarded electronic device holds the power to protect Mother Earth and light up a young girl's future. We bridge the gap between responsible E-waste management and grassroots social empowerment.</p><div class="si-hero-actions"><a class="si-btn si-btn-light" href="#flagship-projects">Explore Our Flagship Projects <span aria-hidden="true">→</span></a><a class="si-btn si-btn-ghost" href="#join-movement">Join the Movement</a></div></div><div class="si-orbit-art" aria-hidden="true"><div class="si-orbit-ring"></div><div class="si-orbit-core"><svg viewBox="0 0 100 100"><path d="M50 79c-8-10-28-20-28-40 0-13 10-23 23-23 8 0 13 5 16 11 4-6 9-11 17-11 13 0 23 10 23 23 0 20-20 30-28 40H50Z" transform="translate(-9 0) scale(.9)"/><path d="M48 71c-2-17 2-34 15-48M50 51c-10-8-18-9-25-8m26 17c9-9 17-12 26-12" stroke-linecap="round"/><path d="M48 75v-9" /></svg></div><div class="si-orbit-chip si-chip-a"><svg viewBox="0 0 24 24"><path d="M12 21s-8-4.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.5-8 11-8 11Z"/></svg>Education</div><div class="si-orbit-chip si-chip-b"><svg viewBox="0 0 24 24"><path d="M3 12h18M12 3v18M5 5l14 14M19 5 5 19"/></svg>Community</div><div class="si-orbit-chip si-chip-c"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-11a8 8 0 1 0-16 0c0 7 8 11 8 11Z"/><path d="M8 11c2-3 6-3 8 0-2 3-6 3-8 0Z"/></svg>Planet</div></div></div></section>
+<section class="si-section" id="flagship-projects"><div class="si-wrap"><div class="si-heading"><div class="si-eyebrow">OUR FLAGSHIP SOCIAL PROJECTS</div><h2>Our Flagship Social Projects</h2><p>Three connected initiatives turn responsible E-waste action into education, community leadership and environmental awareness.</p></div><div class="si-project-grid">
+<article class="si-card"><div class="si-card-top"><div class="si-icon"><svg viewBox="0 0 48 48"><path d="M24 42s-15-8-15-22a9 9 0 0 1 15-6 9 9 0 0 1 15 6c0 14-15 22-15 22Z"/><path d="M16 25h16M24 17v16M7 8l4 4m30-4-4 4"/></svg></div><span class="si-number">PROJECT 01</span></div><h3>Ek Aur Beti Initiative (E-Waste to Education)</h3><p class="si-tagline">Protecting Mother Earth while empowering Her Daughters.</p><p>Electronic waste is one of the fastest-growing environmental threats, yet it holds immense hidden value. Through our flagship Ek Aur Beti initiative, we channel the value recovered from responsible E-waste recycling directly toward the education, school supplies, and digital literacy of underprivileged girls. Every old phone, laptop, or wire you recycle with us becomes a stepping stone for a girl's future.</p></article>
+<article class="si-card"><div class="si-card-top"><div class="si-icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="13" r="7"/><circle cx="10" cy="20" r="5"/><circle cx="38" cy="20" r="5"/><path d="M11 40v-5a9 9 0 0 1 18 0v5M2 39v-4a7 7 0 0 1 9-7m35 11v-4a7 7 0 0 0-9-7"/></svg></div><span class="si-number">PROJECT 02</span></div><h3>The 100 Change Makers Program</h3><p class="si-tagline">Building a community-led green movement.</p><p>Real change happens when citizens take charge. We are bringing together 100 passionate individuals—men and women from diverse backgrounds including homemakers, students, educators, and professionals—to act as local sustainability ambassadors. Our Change Makers lead neighborhood collection drives, spread awareness about waste segregation, and inspire their communities to adopt zero-waste habits.</p></article>
+<article class="si-card"><div class="si-card-top"><div class="si-icon"><svg viewBox="0 0 48 48"><path d="M24 7 29 18l12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1 5-11Z"/><path d="M24 16v9m0 6h.01"/></svg></div><span class="si-number">PROJECT 03</span></div><h3>Climate Superhero Drive</h3><p class="si-tagline">Nurturing tomorrow's environmental guardians today.</p><p>Children are the strongest catalysts for change inside every home. Through interactive workshops and E-waste collection drives in schools, we educate students about the dangers of toxic electronics and the magic of the circular economy. Students who actively participate and bring in household E-waste are recognized and certified as Climate Superheroes.</p></article>
+</div></div></section>
+<section class="si-section si-section-alt" id="impact-process"><div class="si-wrap"><div class="si-heading"><div class="si-eyebrow">FROM COLLECTION TO EMPOWERMENT</div><h2>How Our Impact Works</h2></div><div class="si-process-grid">
+<div class="si-step-wrap"><article class="si-step"><div class="si-step-head"><div class="si-step-icon"><svg viewBox="0 0 48 48"><path d="M8 14h32l-3 27H11L8 14Z"/><path d="M17 14a7 7 0 0 1 14 0M24 22v12m-5-5 5 5 5-5"/></svg></div><div><span class="si-step-index">STEP 1</span><h3>Collect</h3></div></div><p>We gather household and corporate E-waste through doorstep pickups, school drop-boxes, and our Change Maker network.</p></article><span class="si-step-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div>
+<div class="si-step-wrap"><article class="si-step"><div class="si-step-head"><div class="si-step-icon"><svg viewBox="0 0 48 48"><path d="m10 17 8-8 8 8M18 9v18a8 8 0 0 0 8 8h5M38 31l-8 8-8-8M30 39V21a8 8 0 0 0-8-8h-5"/></svg></div><div><span class="si-step-index">STEP 2</span><h3>Recycle Safely</h3></div></div><p>All collected electronics are sent strictly to government-authorized recyclers to ensure zero toxic leakage into our soil and water.</p></article><span class="si-step-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></div>
+<div class="si-step-wrap"><article class="si-step"><div class="si-step-head"><div class="si-step-icon"><svg viewBox="0 0 48 48"><path d="M24 42V23m0 0c-1-11-9-15-18-14 0 10 6 18 18 18m0-4c1-11 9-15 18-14 0 10-6 18-18 18M15 42h18"/></svg></div><div><span class="si-step-index">STEP 3</span><h3>Empower</h3></div></div><p>A dedicated portion of the proceeds generated from recycling is utilized to provide educational kits, scholarships, and learning resources for young girls.</p></article></div>
+</div></div></section>
+<section class="si-section" id="change-maker-benefits"><div class="si-wrap"><div class="si-heading"><div class="si-eyebrow">BECOME PART OF THE MOVEMENT</div><h2>Why Become an Eco Orbit Change Maker?</h2><p>Contribute locally, grow your leadership and connect with people working toward a greener future.</p></div><div class="si-benefit-grid">
+<article class="si-benefit"><div class="si-icon"><svg viewBox="0 0 48 48"><path d="M24 5 29 17l13 1-10 9 3 14-11-7-11 7 3-14-10-9 13-1 5-12Z"/></svg></div><h3>Official Recognition</h3><p>Get featured on The Eco Orbit website and social media handles as a verified Sustainability Ambassador.</p></article>
+<article class="si-benefit"><div class="si-icon"><svg viewBox="0 0 48 48"><path d="M12 7h18l8 8v26H12zM30 7v9h8M18 25h14m-14 7h14"/></svg></div><h3>Certified Impact</h3><p>Receive an official Change Maker Certificate and Letter of Recommendation to boost your professional portfolio and resume.</p></article>
+<article class="si-benefit"><div class="si-icon"><svg viewBox="0 0 48 48"><path d="M24 42s-15-8-15-22a9 9 0 0 1 15-6 9 9 0 0 1 15 6c0 14-15 22-15 22Z"/><path d="M24 18v14m-7-7h14"/></svg></div><h3>Direct Social Credit</h3><p>Get personal recognition when the E-waste you collect funds a young girl's education kit under our Ek Aur Beti initiative.</p></article>
+<article class="si-benefit"><div class="si-icon"><svg viewBox="0 0 48 48"><path d="M24 5 29 17l13 1-10 9 3 14-11-7-11 7 3-14-10-9 13-1 5-12Z"/><path d="M17 25h14m-7-7v14"/></svg></div><h3>Rewards &amp; Honors</h3><p>Monthly eco-friendly hampers for top contributors and an annual Green Leadership Award.</p></article>
+<article class="si-benefit"><div class="si-icon"><svg viewBox="0 0 48 48"><circle cx="17" cy="16" r="7"/><circle cx="34" cy="19" r="5"/><path d="M4 41v-5a13 13 0 0 1 26 0v5m2-12a9 9 0 0 1 12 9v3"/></svg></div><h3>Exclusive Network</h3><p>Connect and collaborate with 100 like-minded leaders, educators, and professionals across sectors.</p></article>
+</div></div></section>
+<section class="si-section si-goals" id="impact-goals"><div class="si-wrap"><div class="si-heading"><div class="si-goals-label">2026–27 · Future Goals / Targets</div><h2>Our Impact Roadmap (2026–27 Goals)</h2><p>These are forward-looking mission targets, not achieved or verified impact results.</p></div><div class="si-goals-grid">
+<article class="si-goal"><div class="si-goal-icon"><svg viewBox="0 0 48 48"><path d="M8 13h32l-3 28H11L8 13Z"/><path d="M17 13a7 7 0 0 1 14 0M18 25h12m-6-6v12"/></svg></div><strong>1,000+ Kg</strong><p>E-Waste to be diverted from landfills safely.</p></article>
+<article class="si-goal"><div class="si-goal-icon"><svg viewBox="0 0 48 48"><circle cx="24" cy="14" r="7"/><circle cx="10" cy="20" r="5"/><circle cx="38" cy="20" r="5"/><path d="M11 41v-5a9 9 0 0 1 18 0v5M2 40v-4a7 7 0 0 1 9-7m35 11v-4a7 7 0 0 0-9-7"/></svg></div><strong>100</strong><p>Active Community Change Makers across sectors.</p></article>
+<article class="si-goal"><div class="si-goal-icon"><svg viewBox="0 0 48 48"><path d="M24 42s-15-8-15-22a9 9 0 0 1 15-6 9 9 0 0 1 15 6c0 14-15 22-15 22Z"/><path d="M24 18v14m-7-7h14"/></svg></div><strong>50+ Girls</strong><p>To be supported with educational kits &amp; resources.</p></article>
+<article class="si-goal"><div class="si-goal-icon"><svg viewBox="0 0 48 48"><path d="m5 18 19-11 19 11H5Zm4 3h30M11 21v16m8-16v16m10-16v16m8-16v16M6 40h36"/></svg></div><strong>20+ Schools</strong><p>To be reached through Climate Superhero drives.</p></article>
+</div></div></section>
+<section class="si-join" id="join-movement"><div class="si-wrap"><div class="si-join-panel"><div class="si-eyebrow">TAKE THE NEXT STEP</div><h2>Join the Movement</h2><p class="si-join-copy">Whether you have a drawer full of old chargers, run a school, or want to volunteer your time, there is a place for you at The Eco Orbit Initiative. Click below to get started:</p><div class="si-cta-grid">
+<a class="si-cta is-pending" data-form="pickup" role="link" aria-disabled="true" tabindex="0">Schedule an E-Waste Pickup <small>Form link pending configuration</small></a>
+<a class="si-cta is-pending" data-form="changeMakers" role="link" aria-disabled="true" tabindex="0">Apply for 100 Change Makers <small>Form link pending configuration</small></a>
+<a class="si-cta is-pending" data-form="schoolDrive" role="link" aria-disabled="true" tabindex="0">Organize a School Drive <small>Form link pending configuration</small></a>
+</div><p class="si-cta-status" id="formConfigStatus" role="status" aria-live="polite">Google Form links are awaiting configuration. These buttons will activate when the official URLs are added.</p></div></div></section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><p>© 2026 Eco-Orbit Initiatives · Gorakhpur, Uttar Pradesh</p><p><a href="/">Home</a> · <a href="/about-us/">About Us</a> · <a href="/what-we-do.html">What We Do</a> · <a href="/projects.html">Our Projects</a> · <a href="/social-impact/">Social Impact</a></p></div></footer>
+<script src="/social-impact-forms.js"></script>
+<script>
+(function(){
+ const nav=document.getElementById('mainNav'),toggle=document.getElementById('mobileToggle'),dropdown=document.getElementById('aboutDropdown'),dropButton=dropdown&&dropdown.querySelector('.nav-dropdown-toggle');
+ const setMenu=open=>{if(nav)nav.classList.toggle('open',open);if(toggle)toggle.setAttribute('aria-expanded',String(open))};
+ if(toggle&&nav)toggle.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+ if(dropdown&&dropButton){const setDrop=open=>{dropdown.classList.toggle('dropdown-open',open);dropButton.setAttribute('aria-expanded',String(open))};dropButton.addEventListener('click',()=>setDrop(window.matchMedia('(min-width: 761px)').matches?true:!dropdown.classList.contains('dropdown-open')));dropdown.addEventListener('mouseenter',()=>{if(window.matchMedia('(min-width: 761px)').matches)setDrop(true)});dropdown.addEventListener('mouseleave',()=>{if(window.matchMedia('(min-width: 761px)').matches)setDrop(false)});document.addEventListener('pointerdown',e=>{if(!dropdown.contains(e.target))setDrop(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'){setDrop(false);setMenu(false);dropButton.blur()}});dropdown.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{setDrop(false);setMenu(false)}))}
+ const config=window.ECO_ORBIT_SOCIAL_IMPACT_FORMS||{};
+ const labels={pickup:'Schedule an E-Waste Pickup',changeMakers:'Apply for 100 Change Makers',schoolDrive:'Organize a School Drive'};
+ document.querySelectorAll('[data-form]').forEach(link=>{const key=link.dataset.form,url=typeof config[key]==='string'?config[key].trim():'';if(/^https:\/\/docs\.google\.com\/forms\//i.test(url)){link.href=url;link.target='_blank';link.rel='noopener noreferrer';link.removeAttribute('role');link.removeAttribute('aria-disabled');link.removeAttribute('tabindex');link.classList.remove('is-pending');const note=link.querySelector('small');if(note)note.textContent='Opens the official Google Form'}else{link.removeAttribute('href');link.setAttribute('aria-disabled','true');link.classList.add('is-pending');link.addEventListener('click',e=>e.preventDefault())}});
+ const pending=Object.keys(labels).filter(key=>!(typeof config[key]==='string'&&/^https:\/\/docs\.google\.com\/forms\//i.test(config[key].trim())));
+ const status=document.getElementById('formConfigStatus');
+ if(status&&pending.length===0)status.textContent='All official Google Form links are configured.';
+ else if(status)status.textContent='Google Form links awaiting configuration: '+pending.map(key=>labels[key]).join('; ')+'. The buttons remain inactive until the official URLs are added.';
+})();
+</script>
+</body></html>
