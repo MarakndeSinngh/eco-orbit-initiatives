@@ -15,5 +15,11 @@
       "destination": "/meet-the-founder/",
       "permanent": true
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/plastic-free-orbit",
+      "destination": "/plastic-free-orbit.html"
+    }
   ]
 }
