@@ -95,7 +95,7 @@ html[data-theme="dark"]{
   --eco-project-menu-hover:#293d31;
   --eco-project-menu-shadow:0 12px 28px rgba(0,0,0,.3);
 }
-@media(max-width:1200px){
+@media(max-width:1024px){
   #projectsDropdown .nav-submenu{
     position:static!important;
     left:auto!important;
