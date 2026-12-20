@@ -581,5 +581,4 @@ main>.section :is(.bin-card,.roadmap-step,.quiz-card,.mission-vision-card,.sdg-c
 main>.section :is(.bin-card,.quiz-card,.sdg-card){display:flex;flex-direction:column}
 @media(max-width:768px){
   main>.section{padding-block:clamp(2rem,3.6vw,2.5rem)!important}
-  .hero{padding:76px 0 72px}
 }
