@@ -15,7 +15,7 @@
       storeLink.textContent = 'Plastic-Free Orbit';
       nav.insertBefore(storeLink, socialLink.nextSibling);
       storeLink.addEventListener('click', () => {
-        if (window.matchMedia('(max-width: 1200px)').matches) {
+        if (window.matchMedia('(max-width: 1024px)').matches) {
           nav.classList.remove('open');
           if (mobileToggle) mobileToggle.setAttribute('aria-expanded', 'false');
         }
@@ -26,7 +26,7 @@
 
   dropdown.dataset.bound = 'true';
 
-  const isDesktop = () => window.matchMedia('(min-width: 1201px)').matches;
+  const isDesktop = () => window.matchMedia('(min-width: 1025px)').matches;
   const setOpen = (open) => {
     dropdown.classList.toggle('dropdown-open', open);
     button.setAttribute('aria-expanded', String(open));
