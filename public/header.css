@@ -237,7 +237,7 @@ html[data-theme="dark"] .header-inner>.nav .nav-submenu a:focus-visible{backgrou
 }
 
 /* Shared vertical rhythm for secondary pages; hero compositions remain content-led and untouched. */
-main>section:not([class*="hero"]):not([class*="footer"]):not([class*="cta"]){
+main>section:not([class*="hero"]):not([class*="footer"]):not([class*="cta"]):not(.impact){
   padding-block:var(--eco-section-space)!important;
 }
 main>section :is(.eyebrow,.section-kicker,.kicker)+h2,
