@@ -568,3 +568,18 @@ footer.footer .footer-nav svg{color:#4f8b5d!important;flex:0 0 auto!important}@m
 .purpose-section .mission-vision-label{position:absolute;top:12px;right:clamp(20px,2.5vw,38px);margin:0}
 .purpose-section .mission-vision-card>p.rethink-recover-power{display:flex;align-items:center;flex-wrap:wrap;gap:8px;width:fit-content;max-width:100%;white-space:normal}
 .rethink-recover-power .rrp-separator{display:inline-flex;align-items:center;justify-content:center;font-weight:400;line-height:1}@media(max-width:760px){.purpose-section .mission-vision-card>p.rethink-recover-power{gap:7px}}
+
+
+/* Home-page rhythm audit: keep hero geometry intact; standardize only content sections and grids. */
+:root{--eco-section-space:clamp(2rem,3.6vw,3.25rem);--eco-card-gap:clamp(1rem,1.8vw,1.35rem)}
+main>.section{padding-block:var(--eco-section-space)!important}
+main>.section .section-kicker+h2,
+main>.section .eyebrow-pill+h2{margin-top:.45rem!important}
+main>.section .section-heading{gap:clamp(1rem,1.8vw,1.35rem);margin-bottom:clamp(1rem,1.8vw,1.35rem)}
+main>.section :is(.grid,.bin-grid,.roadmap,.benefit-grid,.resource-grid,.audience-grid,.sdg-grid,.quiz-options){gap:var(--eco-card-gap)}
+main>.section :is(.bin-card,.roadmap-step,.quiz-card,.mission-vision-card,.sdg-card){height:100%}
+main>.section :is(.bin-card,.quiz-card,.sdg-card){display:flex;flex-direction:column}
+@media(max-width:768px){
+  main>.section{padding-block:clamp(2rem,3.6vw,2.5rem)!important}
+  .hero{padding:76px 0 72px}
+}
