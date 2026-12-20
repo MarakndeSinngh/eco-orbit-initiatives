@@ -262,3 +262,10 @@ main>section :is(.card,.feature-card,.project-card)>:last-child{margin-top:auto}
 @media(max-width:650px){
   .pfo-compare-card>.pfo-compare-art{flex-basis:230px!important;height:230px!important}
 }
+
+.header-inner>.nav>.nav-dropdown>.nav-dropdown-toggle[aria-current="page"],
+.header-inner>.nav>.nav-dropdown>.nav-dropdown-trigger[aria-current="page"]{
+  background:var(--eco-nav-pill-active)!important;
+  border-color:rgba(45,106,79,.35)!important;
+  color:var(--eco-header-leaf)!important;
+}
