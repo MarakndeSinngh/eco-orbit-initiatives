@@ -251,3 +251,14 @@ main>section :is(.card,.feature-card,.project-card)>:last-child{margin-top:auto}
   .whatsapp-float{right:12px!important;bottom:calc(12px + env(safe-area-inset-bottom,0px))!important;width:46px!important;height:46px!important;min-width:46px!important;justify-content:center!important;padding:0!important}
   .whatsapp-float span{display:none!important}
 }
+
+/* Explicit active-link hook and equal-height feature/comparison cards. */
+.header-inner>.nav>a.active,
+.header-inner>.nav>a[aria-current="page"]{background:var(--eco-nav-pill-active)!important;border-color:rgba(45,106,79,.35)!important;color:var(--eco-header-leaf)!important}
+.pfo-compare-grid{align-items:stretch!important}
+.pfo-compare-card{display:flex!important;flex-direction:column!important;height:100%!important;min-width:0!important}
+.pfo-compare-card>.pfo-compare-art{flex:0 0 360px!important;height:360px!important;min-height:0!important}
+.pfo-compare-card>.pfo-compare-caption{margin-top:auto!important}
+@media(max-width:650px){
+  .pfo-compare-card>.pfo-compare-art{flex-basis:230px!important;height:230px!important}
+}
