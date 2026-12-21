@@ -39,9 +39,10 @@
 .pfo-compare-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:30px}
 .pfo-compare-card{overflow:hidden;border:1px solid #e2e7e3;border-radius:20px;background:#f5f5f3;box-shadow:0 12px 30px #1b43320b}
 .pfo-compare-card.eco{border-color:#cce5d1;background:#eff8f0}
-.pfo-compare-art{height:auto;min-height:0;padding:18px;box-sizing:border-box}
+.pfo-compare-art{height:auto;min-height:0;padding:18px;box-sizing:border-box;display:flow-root;overflow:visible}
+.pfo-compare-art img{display:block!important;position:static!important;width:100%!important;height:auto!important;max-width:100%;min-height:0!important;object-fit:initial!important}
 .pfo-compare-art .pfo-image-placeholder{min-height:210px}
-.pfo-compare-caption{padding:20px 22px 23px}
+.pfo-compare-caption{position:relative;display:block;clear:both;z-index:1;padding:20px 22px 23px;background:inherit}
 .pfo-compare-caption small{font-size:10px;font-weight:850;letter-spacing:1.2px;color:#788078;text-transform:uppercase}
 .pfo-compare-card.eco .pfo-compare-caption small{color:#328052}
 .pfo-compare-caption h3{margin:7px 0 0;color:#293b31;font-size:21px;line-height:1.35}
