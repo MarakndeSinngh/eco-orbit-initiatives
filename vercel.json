@@ -20,6 +20,22 @@
     {
       "source": "/plastic-free-orbit",
       "destination": "/plastic-free-orbit.html"
+    },
+    {
+      "source": "/projects/global-green-school",
+      "destination": "/projects/global-green-school/index.html"
+    },
+    {
+      "source": "/projects/maati-chakra",
+      "destination": "/projects/maati-chakra/index.html"
+    },
+    {
+      "source": "/projects/resource-recovery-sdg",
+      "destination": "/projects/resource-recovery-sdg/index.html"
+    },
+    {
+      "source": "/projects/punar-urja-chakra",
+      "destination": "/projects/punar-urja-chakra/index.html"
     }
   ]
 }
