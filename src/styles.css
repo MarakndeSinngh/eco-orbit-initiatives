@@ -475,6 +475,8 @@ footer.footer .footer-nav svg{color:#4f8b5d!important;flex:0 0 auto!important}@m
   
   
   .footer-nav{gap:10px!important}
+  .footer-nav>span:last-child{display:block!important;line-height:1.55!important}
+  .footer-nav>span:last-child b{display:block!important;margin:0 0 3px!important}
   .footer-nav h4{margin-bottom:5px!important}
   .footer-disclaimer{font-size:9px!important;padding:15px 0 17px!important}
   .footer-bottom>.wrap{flex-direction:column!important;align-items:flex-start!important;gap:5px!important;padding:14px 0 20px!important}
