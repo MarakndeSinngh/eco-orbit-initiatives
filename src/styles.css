@@ -1012,3 +1012,49 @@ main>.section :is(.bin-card,.quiz-card,.sdg-card){display:flex;flex-direction:co
 
 .footer-nav h3{font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;color:#173f30;margin:3px 0 7px;font-weight:800}
 @media(max-width:720px){.footer-nav h3{font-size:14px;margin-bottom:5px!important}}
+
+
+/* Compact five-column Eco-Orbit footer */
+.footer{background:#edf6f0!important;color:#315c4c!important;padding:48px 0 0!important}
+.footer-top{display:grid!important;grid-template-columns:minmax(250px,1.8fr) repeat(4,minmax(0,1fr))!important;align-items:start!important;gap:34px!important;padding-bottom:28px!important}
+.footer-brand{min-width:0!important;grid-column:auto!important}
+.footer-brand .brand-lockup-footer{width:100%!important;max-width:285px!important;gap:12px!important;align-items:center!important}
+.footer-brand .brand-lockup-footer>img{width:76px!important;height:76px!important;flex:0 0 76px!important;object-fit:contain!important}
+.footer-brand .brand-lockup-footer .brand-copy{min-width:0!important}
+.footer-brand .brand-lockup-footer .brand-copy strong{font-size:clamp(17px,1.45vw,21px)!important;line-height:1.12!important;white-space:normal!important;color:#16835b!important}
+.footer-brand .brand-lockup-footer .brand-copy small{font-size:8px!important;color:#287052!important}
+.footer-brand .footer-tagline{font-family:'Plus Jakarta Sans',sans-serif!important;font-size:14px!important;font-weight:800!important;line-height:1.5!important;color:#173f30!important;margin:13px 0 7px!important}
+.footer-brand .footer-summary{max-width:290px!important;font-size:12px!important;line-height:1.65!important;color:#315c4c!important;margin:0!important}
+.footer-nav{min-width:0!important;gap:10px!important;align-items:flex-start!important}
+.footer-nav h3{font-family:'Plus Jakarta Sans',sans-serif!important;font-size:14px!important;line-height:1.35!important;font-weight:800!important;color:#173f30!important;margin:2px 0 5px!important}
+.footer-nav a,.footer-nav span{display:flex!important;align-items:flex-start!important;font-size:12px!important;line-height:1.5!important;color:#315c4c!important;overflow-wrap:anywhere!important;text-decoration:none!important;min-height:0!important}
+.footer-nav a:hover{color:#16835b!important;text-decoration:underline!important;text-underline-offset:3px}
+.footer-nav svg{margin-top:2px!important;color:#438b66!important}
+.footer-disclaimer{border-top:1px solid #c8ddd2!important;padding:15px 0 16px!important;font-size:10px!important;line-height:1.65!important;color:#456756!important}
+.footer-bottom{background:#e3efe7!important;border-top:1px solid #c8ddd2!important}
+.footer-bottom>.wrap{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important;gap:16px!important;min-height:0!important;padding:12px 0 24px!important;font-size:11px!important;line-height:1.5!important;color:#315c4c!important}
+.whatsapp-float{z-index:45!important}
+@media(max-width:1050px){
+ .footer-top{grid-template-columns:minmax(220px,1.5fr) repeat(4,minmax(0,1fr))!important;gap:20px!important}
+ .footer-brand .brand-lockup-footer>img{width:66px!important;height:66px!important;flex-basis:66px!important}
+ .footer-nav a,.footer-nav span{font-size:11px!important}
+}
+@media(max-width:760px){
+ .footer{padding:34px 0 0!important}
+ .footer-top{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:24px 22px!important;padding-bottom:24px!important}
+ .footer-brand{grid-column:1/-1!important}
+ .footer-brand .brand-lockup-footer{max-width:300px!important}
+ .footer-brand .footer-summary{max-width:520px!important}
+ .footer-nav{gap:10px!important}
+ .footer-nav h3{font-size:14px!important;margin-bottom:3px!important}
+ .footer-nav a,.footer-nav span{font-size:12px!important;line-height:1.55!important;min-height:24px!important}
+ .footer-disclaimer{font-size:10px!important;line-height:1.6!important;padding:14px 0!important}
+ .footer-bottom>.wrap{flex-direction:row!important;align-items:center!important;justify-content:space-between!important;gap:12px!important;padding:12px 0 88px!important;font-size:10px!important}
+}
+@media(max-width:390px){
+ .footer-top{gap:21px 14px!important}
+ .footer-brand .brand-lockup-footer>img{width:60px!important;height:60px!important;flex-basis:60px!important}
+ .footer-brand .brand-lockup-footer .brand-copy strong{font-size:17px!important}
+ .footer-nav a,.footer-nav span{font-size:11px!important}
+ .footer-bottom>.wrap{font-size:9px!important}
+}
