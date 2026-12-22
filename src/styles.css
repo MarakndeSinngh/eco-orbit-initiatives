@@ -1103,3 +1103,33 @@ main>.section :is(.bin-card,.quiz-card,.sdg-card){display:flex;flex-direction:co
     width: 160px !important;
   }
 }
+/* Footer wordmark size fix — Desktop, Tablet & Mobile */
+.brand-lockup-footer {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+}
+
+.brand-lockup-footer .brand-wordmark {
+  display: block !important;
+  width: 240px !important;
+  max-width: 240px !important;
+  height: auto !important;
+  flex: 0 0 auto !important;
+  object-fit: contain !important;
+}
+
+@media (max-width: 1024px) {
+  .brand-lockup-footer .brand-wordmark {
+    width: 205px !important;
+    max-width: 205px !important;
+  }
+}
+
+@media (max-width: 540px) {
+  .brand-lockup-footer .brand-wordmark {
+    width: 175px !important;
+    max-width: 175px !important;
+  }
+}
+
