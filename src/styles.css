@@ -46,7 +46,7 @@
 }
 @media(max-width:390px){
  .brand-lockup>.brand-emblem{width:31px;height:31px}
- .brand-lockup>.brand-wordmark{width:137px}
+ .brand-lockup>.brand-wordmark{width:237px}
  .header-inner{gap:6px}
  .header-inner>.theme-switcher .theme-trigger{padding:6px 7px;font-size:9px}
  .header-inner>.mobile-toggle{padding:5px}
