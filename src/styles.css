@@ -1058,3 +1058,48 @@ main>.section :is(.bin-card,.quiz-card,.sdg-card){display:flex;flex-direction:co
  .footer-nav a,.footer-nav span{font-size:11px!important}
  .footer-bottom>.wrap{font-size:9px!important}
 }
+/* Footer logo size fix — Desktop, Tablet & Mobile */
+.brand-lockup-footer {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+
+/* Desktop */
+.brand-lockup-footer .brand-emblem {
+  width: 52px !important;
+  height: 52px !important;
+  flex: 0 0 52px !important;
+  object-fit: contain !important;
+}
+
+.brand-lockup-footer .brand-wordmark {
+  width: 210px !important;
+  height: auto !important;
+  max-width: 100% !important;
+  object-fit: contain !important;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .brand-lockup-footer .brand-emblem {
+    width: 44px !important;
+    height: 44px !important;
+    flex: 0 0 44px !important;
+  }
+  .brand-lockup-footer .brand-wordmark {
+    width: 185px !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 540px) {
+  .brand-lockup-footer .brand-emblem {
+    width: 38px !important;
+    height: 38px !important;
+    flex: 0 0 38px !important;
+  }
+  .brand-lockup-footer .brand-wordmark {
+    width: 160px !important;
+  }
+}
