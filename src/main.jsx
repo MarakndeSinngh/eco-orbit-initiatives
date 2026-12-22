@@ -148,7 +148,7 @@ return <>
   <div className="wrap footer-top">
     <div className="footer-brand">
       <Brand footer/>
-      <p className="footer-tagline">Towards a Circular &amp; Sustainable Tomorrow</p>
+      
       <p className="footer-summary">Working towards a circular future through waste management, e-waste solutions and resource recovery.</p>
     </div>
     <nav className="footer-nav" aria-label="Company">
