@@ -1138,14 +1138,14 @@ main>.section :is(.bin-card,.quiz-card,.sdg-card){display:flex;flex-direction:co
 /* Match footer logo proportions to the slightly enlarged header lockup */
 .header-inner>.brand-lockup>.brand-emblem,
 .header-inner>.brand-lockup .brand-emblem{
-  width:78px!important;
-  height:78px!important;
-  flex-basis:78px!important;
+  width:82px!important;
+  height:82px!important;
+  flex-basis:82px!important;
 }
 .header-inner>.brand-lockup>.brand-wordmark,
 .header-inner>.brand-lockup .brand-wordmark{
-  width:272px!important;
-  flex-basis:272px!important;
+  width:275px!important;
+  flex-basis:275px!important;
 }
 .footer-brand .brand-lockup-footer{
   display:flex!important;
