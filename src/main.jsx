@@ -180,7 +180,7 @@ return <>
     </nav>
   </div>
   <div className="wrap footer-disclaimer">Eco-Orbit Initiatives is an independent sustainability initiative. References to Mission LiFE and applicable waste-management frameworks are for educational and contextual purposes and do not imply government endorsement, affiliation or certification. Waste handling, e-waste collection and disposal should be undertaken through applicable authorized channels.</div>
-  <div className="footer-bottom"><div className="wrap"><span>© 2026 Eco-Orbit Initiatives</span><span>Made in Gorakhpur</span></div></div>
+  <div className="footer-bottom"><div className="wrap"><span>© 2026 Eco-Orbit Initiatives</span><span>Made in Gorakhpur By MarkSpandanMedia</span></div></div>
 </footer>
 <a className="whatsapp-float" href="https://wa.me/918127399480?text=Hello%20Eco-Orbit%20Initiatives%2C%20I%20would%20like%20to%20discuss%20a%20waste%20management%20requirement." target="_blank" rel="noreferrer" aria-label="Chat with Eco-Orbit on WhatsApp"><MessageCircle/><span>Chat with us</span></a>
 {toast&&<div className="toast"><CheckCircle2 size={19}/>{toast}<button onClick={()=>setToast('')} aria-label="Dismiss">×</button></div>}
