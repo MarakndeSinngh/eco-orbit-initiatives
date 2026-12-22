@@ -10,36 +10,60 @@
   <link rel="stylesheet" href="/theme-switcher.css">
   <link rel="stylesheet" href="/header.css">
   <style>
-    /* Fix extra blank gap inside Card 02 & Card 03 */
-    .service-grid {
-      align-items: start !important;
-    }
-    .service-grid .card {
-      display: flex !important;
-      flex-direction: column !important;
-      justify-content: flex-start !important;
-      align-items: flex-start !important;
-      gap: 10px !important;
-      height: auto !important;
-    }
-    .service-grid .card .card-icon,
-    .service-grid .card .tag,
-    .service-grid .card h3,
-    .service-grid .card p,
-    .service-grid .card ul {
-      margin-top: 0 !important;
-      margin-bottom: 0 !important;
-    }
-    .service-grid .card h3 {
-      margin-bottom: 4px !important;
-    }
-    .service-grid .card p + p,
-    .service-grid .card p + ul {
-      margin-top: 6px !important;
-    }
-    .service-grid .card ul {
-      padding-left: 18px !important;
-    }
+    /* Fix extra blank gap + symmetric 5-card grid alignment */
+.service-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 24px !important;
+  align-items: stretch !important;
+}
+
+.service-grid .card {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-start !important;
+  align-items: flex-start !important;
+  gap: 10px !important;
+  height: 100% !important;
+  margin: 0 !important;
+}
+
+/* Last odd card (05) spans full width so there is no orphan blank slot */
+.service-grid .card:last-child:nth-child(odd) {
+  grid-column: 1 / -1 !important;
+}
+
+.service-grid .card .card-icon,
+.service-grid .card .tag,
+.service-grid .card h3,
+.service-grid .card p,
+.service-grid .card ul {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+.service-grid .card h3 {
+  margin-bottom: 4px !important;
+}
+
+.service-grid .card p + p,
+.service-grid .card p + ul {
+  margin-top: 6px !important;
+}
+
+.service-grid .card ul {
+  padding-left: 18px !important;
+}
+
+@media (max-width: 768px) {
+  .service-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+  .service-grid .card:last-child:nth-child(odd) {
+    grid-column: auto !important;
+  }
+}
   </style>
 </head>
 <body>
