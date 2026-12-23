@@ -22,6 +22,9 @@
       });
     }
   }
+  // Enforce the canonical project name even if a stale/static menu fragment is present.
+  const canonicalProjectLink = dropdown.querySelector('a[href="/projects/punah-urja-chakra"]');
+  if (canonicalProjectLink) canonicalProjectLink.textContent = 'Punah Urja Chakra';
   if (!button) return;
 
   dropdown.dataset.bound = 'true';
