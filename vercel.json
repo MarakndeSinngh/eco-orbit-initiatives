@@ -45,6 +45,10 @@
     {
       "source": "/projects/punah-urja-chakra",
       "destination": "/projects/punah-urja-chakra/index.html"
+    },
+    {
+      "source": "/eco-gifting/corporate-school-combos",
+      "destination": "/eco-gifting/corporate-school-combos/index.html"
     }
   ]
 }
