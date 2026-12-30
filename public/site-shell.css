@@ -286,6 +286,8 @@ footer.footer .footer-nav{gap:11px!important}
 /* Audit design tokens and shared shell accessibility. */
 :root{--color-primary:#183f2e;--color-secondary:#2f7658;--color-light-green:#eaf5ed;--color-text:#18372d;--color-text-muted:#52665d;--container-width:1200px;--page-padding:24px;--section-spacing:80px;--card-gap:24px;--card-radius:16px;--button-radius:8px}
 *,*::before,*::after{box-sizing:border-box}
+.wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+img{max-width:100%}
 html{scroll-behavior:smooth}
 section[id]{scroll-margin-top:100px}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #2f7658;outline-offset:3px}
@@ -301,6 +303,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .footer-bottom>.wrap{padding:14px 0 24px!important}
 .whatsapp-float{z-index:20;max-width:calc(100vw - 32px)}
 @media(max-width:1050px){.footer-top{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:28px 24px!important}.footer-brand{grid-column:1/-1!important}.footer-contact a[href^="mailto:"]{font-size:13px!important}}
-@media(max-width:760px){.footer-top{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:24px 16px!important}.footer-bottom>.wrap{flex-wrap:wrap!important;padding-bottom:72px!important}.whatsapp-float{right:12px!important;bottom:12px!important;min-width:48px;min-height:48px;justify-content:center}.whatsapp-float span:not(.wa-icon){display:none}}
+@media(max-width:760px){.wrap{width:min(100% - 34px,540px)}.footer-top{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:24px 16px!important}.footer-bottom>.wrap{flex-wrap:wrap!important;padding-bottom:72px!important}.whatsapp-float{right:12px!important;bottom:12px!important;min-width:48px;min-height:48px;justify-content:center}.whatsapp-float span:not(.wa-icon){display:none}}
 @media(max-width:540px){.footer-top{grid-template-columns:1fr!important}.footer-brand{grid-column:auto!important}.footer-contact a[href^="mailto:"]{font-size:13px!important}.footer-bottom>.wrap{flex-direction:column!important;align-items:flex-start!important}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
