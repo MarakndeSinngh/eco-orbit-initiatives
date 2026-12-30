@@ -56,7 +56,7 @@ return <>
     <div className="wrap home-hero-layout">
       <div className="home-hero-content">
         <p>FROM WASTE TO WORTH</p>
-        <div className="home-hero-local"><h2>Turning Waste into Sustainable Value</h2> </div>
+        <div className="home-hero-local-1"><h2>Turning Waste into Sustainable Value</h2> </div>
         <div className="home-hero-actions">
           <a className="btn btn-primary" href="/what-we-do.html">Explore Services <ArrowRight size={17}/></a>
           <a className="btn btn-outline" href="/pickup.html">Get a Quote</a>
