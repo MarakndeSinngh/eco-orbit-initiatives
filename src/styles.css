@@ -62,7 +62,7 @@
 .hero .hero-actions .btn-outline{background:#fff!important;color:var(--theme-ink)!important;border:1px solid var(--theme-line)!important;opacity:1!important}
 .hero .hero-actions .btn:hover{filter:brightness(.97)}
 .hero .eyebrow-pill{color:var(--theme-ink)!important;opacity:1!important}
-@media(max-width:720px){.hero .hero-copy>p{font-size:14px;line-height:1.8;color:#52665b!important}.hero .hero-trust{font-size:10px;gap:12px}}
+@media(max-width:720px){.hero .hero-copy>p{font-size:12px;line-height:1.8;color:#52665b!important}.hero .hero-trust{font-size:10px;gap:12px}}
 
 
 /* Contrast guardrails for dark/photographic sections in every appearance theme.
