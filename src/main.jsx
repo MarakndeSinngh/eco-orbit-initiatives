@@ -47,7 +47,7 @@ const submitForm=(e)=>{e.preventDefault();const lines=['School: '+form.school,'C
 return <>
 
 <main>
-<h1 className="sr-only">Eco-Orbit Initiatives</h1>
+
 <section className="hero-only-slider" id="home" aria-label="Eco-Orbit sustainability image gallery">
   <div className="hero-slide-track">
     {serviceSlides.map((slide,i)=><div key={slide.id} className={heroSlide===i?'hero-slide is-active':'hero-slide'} style={loadedSlides.includes(i)?{backgroundImage:`url("${getSlideImageUrl(i)}")`}:undefined} role="img" aria-label={'Eco-Orbit sustainability image '+(i+1)} aria-hidden={heroSlide!==i}/>)}
@@ -56,7 +56,7 @@ return <>
     <div className="wrap home-hero-layout">
       <div className="home-hero-content">
         <p>FROM WASTE TO WORTH</p>
-        <div className="home-hero-local-1"><h2>Turning Waste into Sustainable Value</h2> </div>
+        <div className="home-hero-local-1"><h1>Turning Waste into Sustainable Value</h1> </div>
         <div className="home-hero-actions">
           <a className="btn btn-primary" href="/what-we-do.html">Explore Services <ArrowRight size={17}/></a>
           <a className="btn btn-outline" href="/pickup.html">Get a Quote</a>
