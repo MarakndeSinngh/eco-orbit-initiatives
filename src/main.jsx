@@ -64,7 +64,7 @@ return <>
       </div>
       <div className="home-hero-local"><h2>Act Local. Impact Global</h2><a className="btn home-hero-local-cta" href="/get-involved.html">Explore Now <ArrowRight size={17}/></a>
       </div>
-    </div><a className="home-hero-scroll" href="#sdg-alignment"><span>Go Green Below</span><span aria-hidden="true">↓</span></a>
+    </div><a className="home-hero-scroll" href="#sdg-alignment"><span>Below Green Go</span><span aria-hidden="true">↓</span></a>
   </div>
 {/* <button type="button" className="hero-image-arrow hero-image-prev" onClick={()=>showSlide((heroSlide+serviceSlides.length-1)%serviceSlides.length)} aria-label="Previous image">‹</button> */}
   {/* <div className="hero-image-dots" aria-label="Choose image from sustainability gallery">{serviceSlides.map((slide,i)=><button key={slide.id} type="button" className={heroSlide===i?'active':''} onClick={()=>showSlide(i)} aria-label={'Show image '+(i+1)} aria-current={heroSlide===i?'true':undefined}/>)}</div> */}
