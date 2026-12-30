@@ -6,7 +6,7 @@
 :root[data-theme="silver-olive"]{--theme-primary:#77838e;--theme-accent:#697642;--theme-highlight:#8996a2;--theme-soft:#eef0ef;--theme-line:#dce1df;--theme-ink:#46515a}
 :root[data-theme] .announcement,:root[data-theme] .nav-cta,:root[data-theme] .btn-primary,:root[data-theme] .btn:not(.secondary),:root[data-theme] .footer-bottom{background-color:var(--theme-primary);border-color:var(--theme-primary)}
 :root[data-theme] .header{border-bottom-color:var(--theme-line)}
-:root[data-theme] .nav>a:hover,:root[data-theme] .nav>a.active,:root[data-theme] .nav-cta:hover,:root[data-theme] .kicker,:root[data-theme] .section-kicker,:root[data-theme] .card .tag,:root[data-theme] .card a.inline-link{color:var(--theme-accent)}
+:root[data-theme] .nav>a:hover,:root[data-theme] .nav>a.active,:root[datahome-hero-local-cta-theme] .nav-cta:hover,:root[data-theme] .kicker,:root[data-theme] .section-kicker,:root[data-theme] .card .tag,:root[data-theme] .card a.inline-link{color:var(--theme-accent)}
 :root[data-theme] .hero h1,:root[data-theme] .page-hero h1,:root[data-theme] .section h2,:root[data-theme] .hero h1 em,:root[data-theme] .section h2 em,:root[data-theme] .page-hero h1 em{color:var(--theme-ink)}
 :root[data-theme] .eyebrow-pill,:root[data-theme] .card-icon,:root[data-theme] .audience-icon,:root[data-theme] .resource-icon{background:var(--theme-soft);color:var(--theme-accent);border-color:var(--theme-line)}
 :root[data-theme] .hero{background:radial-gradient(circle at 82% 43%,var(--theme-soft) 0,transparent 34%),linear-gradient(120deg,#fbfcfa,var(--theme-soft))}
@@ -1429,7 +1429,7 @@ header.header > .wrap.header-inner > .brand-lockup > .brand-wordmark {
 .home-hero-local-cta:hover{background:#24583f;color:#fff}
 .home-hero-scroll{position:absolute;left:16px;bottom:24px;display:flex;flex-direction:column;align-items:center;gap:8px;color:#fff;text-decoration:none;font-size:11px;font-weight:700;letter-spacing:.12em;pointer-events:auto}
 
-.home-hero-local-1{justify-self:end;text-align:left;color:#fff;padding:28px 32px;pointer-events:auto}
+.home-hero-local-1{justify-self:end;color:#fff;padding:28px 32px;pointer-events:auto}
 .home-hero-local-1 h2{margin:0 0 22px;font-size:clamp(25px,3vw,46px);line-height:1.12;letter-spacing:-.035em;text-shadow:0 2px 12px rgba(0,0,0,.35)}
 
 .home-hero-local-cta{background:#17402c;color:#fff;border:1px solid #fff;text-decoration:none;min-height:48px;padding:12px 20px}
