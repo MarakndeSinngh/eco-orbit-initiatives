@@ -273,9 +273,9 @@ main>section :is(.card,.feature-card,.project-card)>:last-child{margin-top:auto}
 /* Laptop desktop fit: keep all nine pills on one row from 1025px. */
 @media(min-width:1025px){
   .header>.wrap.header-inner{height:76px!important;min-height:76px!important;gap:5px!important}
-  .header-inner>.brand-lockup{max-width:clamp(176px,18vw,220px)!important;gap:6px!important}
+  .header-inner>.brand-lockup{max-width:clamp(220px,18vw,220px)!important;gap:6px!important}
   .header-inner>.brand-lockup>.brand-emblem{flex:0 0 46px!important;width:46px!important;height:46px!important;max-height:46px!important}
-  .header-inner>.brand-lockup>.brand-wordmark{flex:0 1 168px!important;width:168px!important;max-height:44px!important;height:auto!important;max-width:calc(100% - 52px)!important}
+  .header-inner>.brand-lockup>.brand-wordmark{flex:0 1 220px!important;width:220px!important;max-height:50px!important;height:auto!important;max-width:calc(100% - 52px)!important}
   .header-inner>.nav,.header-inner>nav.nav{flex:1 1 auto!important;min-width:0!important;justify-content:flex-end!important;gap:3px!important}
   .header-inner>.nav>a,
   .header-inner>.nav>.nav-dropdown>.nav-dropdown-trigger,
