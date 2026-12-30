@@ -766,15 +766,15 @@ body{overflow-x:hidden}
 .hero-slide-track,.hero-slide{position:absolute;inset:0;width:100%;height:100%}
 .hero-slide{background-repeat:no-repeat;background-size:cover;background-position:center;opacity:0;transition:opacity .75s ease;pointer-events:none;will-change:opacity}
 .hero-slide.is-active{opacity:1}
-.hero-image-arrow{position:absolute;z-index:2;top:50%;transform:translateY(-50%);width:46px;height:46px;border:1px solid rgba(255,255,255,.72);border-radius:50%;background:rgba(8,39,27,.38);color:white;font-size:30px;line-height:1;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(5px);transition:background .2s,transform .2s}
+.hero-image-arrow{position:absolute;z-index:2;top:50%;transform:translateY(-50%);width:46px;height:36px;border:1px solid rgba(255,255,255,.72);border-radius:50%;background:rgba(8,39,27,.38);color:white;font-size:30px;line-height:1;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(5px);transition:background .2s,transform .2s}
 .hero-image-arrow:hover{background:rgba(20,83,46,.8);transform:translateY(-50%) scale(1.06)}
 .hero-image-prev{left:clamp(14px,3vw,42px)}
 .hero-image-next{right:clamp(14px,3vw,42px)}
-.hero-image-dots{position:absolute;z-index:2;left:50%;bottom:clamp(15px,2.2vw,28px);transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:99px;background:rgba(5,34,24,.28);backdrop-filter:blur(5px)}
+.hero-image-dots{position:absolute;z-index:2;left:50%;bottom:clamp(10px,2.2vw,28px);transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:99px;background:rgba(5,34,24,.28);backdrop-filter:blur(5px)}
 .hero-image-dots button{position:relative;display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;border:0;border-radius:50%;background:transparent;cursor:pointer;transition:background .2s}
 .hero-image-dots button::before{content:'';display:block;width:9px;height:9px;border-radius:99px;background:rgba(255,255,255,.78);transition:width .25s,background .25s}
 .hero-image-dots button.active::before{width:26px;background:#a5e95c}
-.hero-image-dots button:focus-visible{outline:2px solid #fff;outline-offset:1px}@media(max-width:720px){.hero-only-slider{height:clamp(230px,56.25vw,420px);min-height:230px}.hero-image-arrow{width:36px;height:36px;font-size:24px}.hero-image-dots{bottom:12px;gap:8px;padding:8px 11px}}@media(prefers-reduced-motion:reduce){.hero-slide,.hero-image-arrow,.hero-image-dots button{transition:none}}
+.hero-image-dots button:focus-visible{outline:2px solid #fff;outline-offset:1px}@media(max-width:720px){.hero-only-slider{height:clamp(230px,56.25vw,420px);min-height:230px}.hero-image-arrow{width:36px;height:36px;font-size:20px}.hero-image-dots{bottom:10px;gap:8px;padding:8px 11px}}@media(prefers-reduced-motion:reduce){.hero-slide,.hero-image-arrow,.hero-image-dots button{transition:none}}
 
 /* Homepage heading descriptions: place supporting copy beneath its heading */
 .section-heading{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:12px}
