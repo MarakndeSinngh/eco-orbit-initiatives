@@ -38,3 +38,10 @@
 .header-inner>.nav>.nav-dropdown{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:0!important;width:100%!important}
 .header-inner>.nav .nav-dropdown-trigger,.header-inner>.nav .nav-dropdown-toggle{display:flex!important;justify-content:space-between!important;width:100%!important;min-height:42px!important;padding:11px 5px!important;font:600 14px/1.35 Inter,Arial,sans-serif!important;white-space:normal!important}
 .header-inner>.nav .nav-dropdown-trigger span,.header-inner>.nav .nav-dropdown-toggle span
+
+/* Single-open dropdowns: JS owns the open state; no hover/focus CSS can expose a second panel. */
+.header .header-inner .nav .nav-dropdown:not(.dropdown-open)>.nav-submenu{display:none!important;visibility:hidden!important;opacity:0!important;pointer-events:none!important}
+.header .header-inner .nav .nav-dropdown.dropdown-open>.nav-submenu{display:flex!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important}
+.header .header-inner .nav .nav-dropdown>.nav-submenu{min-width:240px!important;max-width:min(400px,calc(100vw - 32px))!important;width:max-content!important;box-sizing:border-box!important}
+.header .header-inner .nav .nav-submenu a,.header .header-inner .nav .nav-submenu .gifting-menu-label{white-space:normal!important;overflow-wrap:anywhere!important}
+@media(max-width:1024px){.header .header-inner .nav .nav-dropdown>.nav-submenu{position:static!important;transform:none!important;left:auto!important;right:auto!important;top:auto!important;width:100%!important;min-width:0!important;max-width:none!important;box-shadow:none!important;margin:0!important;padding:4px 0 4px 12px!important;border:0!important;background:transparent!important}}
