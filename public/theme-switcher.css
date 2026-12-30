@@ -119,12 +119,12 @@
 /* Header preview: independently adjustable brand and navigation tracks.
    Only direct header children are targeted; footer branding is untouched. */
 header.header > .wrap.header-inner {
-  --header-mark-size: 82px;
-  --header-wordmark-width: 275px;
+  --header-mark-size: 76px;
+  --header-wordmark-width: 245px;
   --header-brand-gap: 12px;
-  --header-menu-gap: 16px;
+  --header-menu-gap: clamp(8px, 0.85vw, 14px);
   --header-menu-font: 14px;
-  --header-track-gap: 24px;
+  --header-track-gap: 20px;
 }
 header.header > .wrap.header-inner > .brand-lockup {
   gap: var(--header-brand-gap) !important;
@@ -148,14 +148,17 @@ header.header > .wrap.header-inner > .brand-lockup > .brand-wordmark {
 }
 @media (min-width: 1025px) {
   header.header > .wrap.header-inner {
-    display: grid !important;
-    grid-template-columns: max-content minmax(0, 1fr) !important;
+    display: flex !important;
+    flex-flow: row nowrap !important;
     align-items: center !important;
-    column-gap: var(--header-track-gap) !important;
+    justify-content: space-between !important;
+    gap: var(--header-track-gap) !important;
   }
   header.header > .wrap.header-inner > .nav {
-    width: 100% !important;
+    width: auto !important;
+    flex: 1 1 auto !important;
     min-width: 0 !important;
+    margin-left: auto !important;
     justify-content: flex-end !important;
     gap: var(--header-menu-gap) !important;
   }
@@ -169,11 +172,11 @@ header.header > .wrap.header-inner > .brand-lockup > .brand-wordmark {
 }
 @media (min-width: 1025px) and (max-width: 1199px) {
   header.header > .wrap.header-inner {
-    --header-mark-size: 70px;
-    --header-wordmark-width: 235px;
+    --header-mark-size: 64px;
+    --header-wordmark-width: 205px;
     --header-brand-gap: 10px;
-    --header-menu-gap: 10px;
-    --header-track-gap: 16px;
+    --header-menu-gap: 8px;
+    --header-track-gap: 12px;
   }
 }
 @media (max-width: 1024px) {
@@ -198,5 +201,16 @@ header.header > .wrap.header-inner > .brand-lockup > .brand-wordmark {
     --header-mark-size: 46px;
     --header-wordmark-width: 168px;
     --header-brand-gap: 6px;
+  }
+}
+
+@media (min-width: 1025px) {
+  header.header > .wrap.header-inner > .brand-lockup > img {
+    margin: 0 !important;
+    padding: 0 !important;
+    transform: none !important;
+  }
+  header.header > .wrap.header-inner > .mobile-toggle {
+    display: none !important;
   }
 }
