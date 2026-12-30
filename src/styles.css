@@ -1372,3 +1372,49 @@ header.header > .wrap.header-inner > .brand-lockup > .brand-wordmark {
     display: none !important;
   }
 }
+
+
+/* Homepage: exact plain-text navigation used by standalone pages. */
+@media (min-width:1025px){
+  header.header > .wrap.header-inner > nav.nav {
+    display:flex!important;
+    visibility:visible!important;
+    opacity:1!important;
+    justify-content:flex-end!important;
+    gap:var(--header-menu-gap)!important;
+    overflow:visible!important;
+  }
+  header.header > .wrap.header-inner > nav.nav > a,
+  header.header > .wrap.header-inner > nav.nav > .nav-dropdown,
+  header.header > .wrap.header-inner > nav.nav > .nav-dropdown > button {
+    display:inline-flex!important;
+    visibility:visible!important;
+    opacity:1!important;
+    flex:0 0 auto!important;
+    width:auto!important;
+    min-height:0!important;
+    padding:8px 0!important;
+    margin:0!important;
+    border:0!important;
+    border-radius:0!important;
+    background:transparent!important;
+    box-shadow:none!important;
+    color:var(--eco-header-ink)!important;
+    font:600 var(--header-menu-font)/1.2 Inter,Arial,sans-serif!important;
+    text-decoration:none!important;
+  }
+  header.header > .wrap.header-inner > nav.nav > a:hover,
+  header.header > .wrap.header-inner > nav.nav > a:focus-visible,
+  header.header > .wrap.header-inner > nav.nav > .nav-dropdown > button:hover,
+  header.header > .wrap.header-inner > nav.nav > .nav-dropdown > button:focus-visible {
+    color:var(--eco-header-leaf)!important;
+  }
+  header.header > .wrap.header-inner > nav.nav > .nav-dropdown {
+    position:relative!important;
+    padding:0!important;
+  }
+  header.header > .wrap.header-inner > nav.nav > .nav-dropdown > button {
+    gap:6px!important;
+    cursor:pointer!important;
+  }
+}
