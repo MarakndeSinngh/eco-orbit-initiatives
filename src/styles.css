@@ -1418,3 +1418,27 @@ header.header > .wrap.header-inner > .brand-lockup > .brand-wordmark {
     cursor:pointer!important;
   }
 }
+
+
+/* Homepage hero: complementary local-action message and scroll cue. */
+.home-hero-copy{background:linear-gradient(90deg,rgba(5,32,22,.72),rgba(5,32,22,.48) 38%,rgba(5,32,22,.10) 60%,rgba(5,32,22,.48) 100%)}
+.home-hero-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:32px}
+.home-hero-local{justify-self:end;text-align:right;color:#fff;padding:28px 32px;pointer-events:auto}
+.home-hero-local h2{margin:0 0 22px;font-size:clamp(25px,3vw,46px);line-height:1.12;letter-spacing:-.035em;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.home-hero-local-cta{background:#17402c;color:#fff;border:1px solid #fff;text-decoration:none;min-height:48px;padding:12px 20px}
+.home-hero-local-cta:hover{background:#24583f;color:#fff}
+.home-hero-scroll{position:absolute;left:16px;bottom:24px;display:flex;flex-direction:column;align-items:center;gap:8px;color:#fff;text-decoration:none;font-size:11px;font-weight:700;letter-spacing:.12em;pointer-events:auto}
+.home-hero-scroll span:first-child{writing-mode:vertical-rl;transform:rotate(180deg)}
+.home-hero-scroll span:last-child{font-size:22px;line-height:1}
+.home-hero-scroll:focus-visible,.home-hero-local-cta:focus-visible{outline:3px solid #d5ed9f;outline-offset:3px}
+@media(max-width:720px){
+ .home-hero-layout{grid-template-columns:minmax(0,1fr);gap:18px;align-content:center}
+ .home-hero-content{padding:16px 32px}
+ .home-hero-local{justify-self:start;text-align:left;padding:0 32px 22px}
+ .home-hero-local h2{font-size:clamp(22px,5vw,30px);margin-bottom:10px}
+ .home-hero-local-cta{min-height:38px;padding:8px 12px;font-size:12px}
+ .home-hero-scroll{display:none}
+ .home-hero-copy{background:linear-gradient(90deg,rgba(5,32,22,.82),rgba(5,32,22,.46))}
+ .hero-only-slider{height:auto;min-height:430px}
+}
+@media(max-width:380px){.home-hero-content{padding:14px 22px}.home-hero-local{padding:0 22px 20px}.hero-only-slider{min-height:400px}}
