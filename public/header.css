@@ -165,3 +165,24 @@ html[data-theme="dark"] .header-inner>.nav .nav-submenu a:focus-visible{backgrou
 @media(prefers-reduced-motion:reduce){
   .header-inner>.nav>a,.header-inner>.nav>.nav-dropdown>.nav-dropdown-trigger,.header-inner>.nav>.nav-dropdown>.nav-dropdown-toggle{transition:none!important}
 }
+
+/* Dropdown hover reliability: bridge the visual gap so pointer travel stays inside the parent menu. */
+@media (min-width:1025px){
+  .header-inner>.nav .nav-dropdown>.nav-submenu{
+    top:calc(100% + 8px)!important;
+  }
+  .header-inner>.nav .nav-dropdown>.nav-submenu::before{
+    content:""!important;
+    position:absolute!important;
+    left:0!important;
+    right:0!important;
+    top:-12px!important;
+    height:12px!important;
+    background:transparent!important;
+    pointer-events:auto!important;
+  }
+  .header-inner>.nav .nav-dropdown{
+    padding-bottom:8px!important;
+    margin-bottom:-8px!important;
+  }
+}
